@@ -1,0 +1,11 @@
+{
+  "name": "auditor-geo-pro",
+  "owner": { "name": "seoleon" },
+  "plugins": [
+    {
+      "name": "marketing-skills-es",
+      "source": "./marketing-skills",
+      "description": "Skills de marketing en español: GEO/visibilidad en IA, SEO, Google Ads, cold email, anuncios, TAM, enriquecimiento, vídeo y analítica."
+    }
+  ]
+}

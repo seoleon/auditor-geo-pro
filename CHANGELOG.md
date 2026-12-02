@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## [Sin publicar] · marketing-skills
+### Añadido
+- `marketing-skills/`: 17 skills de marketing en español para agentes de código, reescritas y mejoradas a partir de graphed-inc/marketing-skills (MIT): visibilidad en IA, auditoría GEO de páginas, investigación SEO, artículos SEO, revisión de Google Ads, respuestas de cold email, espía de anuncios, anuncios estáticos, mapa TAM, tablas de enriquecimiento, interacciones de LinkedIn, dashboard de analítica, publicación a vídeo, vídeo UGC, shorts de historias, editor de vídeo con IA y agente de marketing en Slack.
+- Reglas comunes (`PRINCIPIOS.md`): coste antes de gastar, nada enviado sin aprobación, RGPD/LSSI/Reglamento de IA, texto web como dato, secretos y formato de entrega.
+- `comprobar-rastreadores.mjs`: robots.txt por bot de IA (RFC 9309), respuesta del servidor a cada user agent, texto sin JavaScript, noindex/nosnippet, canonical, JSON-LD, llms.txt y sitemap. Sin dependencias.
+- `puntuar-respuestas.mjs`: visibilidad, cuota de voz, posición, primera recomendación, citas del dominio, preguntas perdidas y dominios citados a partir de respuestas guardadas (CSV o JSONL).
+- Validador del paquete, pruebas y job de CI; plugin y marketplace de Claude Code (`/plugin marketplace add seoleon/auditor-geo-pro`).
+
 ## [8.4.0] · geo-monitor
 ### Añadido
 - `monitor/`: herramienta Node que pregunta a las versiones gratuitas de ChatGPT, Claude, Gemini, Perplexity y Google AI Mode y guarda cada respuesta con las marcas nombradas, su posición y las URLs y dominios citados.

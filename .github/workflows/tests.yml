@@ -61,3 +61,15 @@ jobs:
       - run: npm ci
       - run: npx playwright install --with-deps chromium
       - run: npm test
+
+  marketing-skills:
+    # Skills de marketing: validación del paquete y pruebas de sus scripts (sin dependencias).
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node marketing-skills/scripts/validar-skills.mjs
+      - run: node --test marketing-skills/tests/*.test.mjs

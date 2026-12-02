@@ -1,0 +1,10 @@
+{
+  "name": "marketing-skills-es",
+  "version": "1.0.0",
+  "description": "17 skills de marketing en español para agentes de código: GEO y visibilidad en IA, SEO, Google Ads, cold email, anuncios, TAM, enriquecimiento, vídeo y analítica. Sin plataforma obligatoria, con coste anunciado y nada enviado sin aprobación.",
+  "author": { "name": "seoleon" },
+  "homepage": "https://github.com/seoleon/auditor-geo-pro/tree/main/marketing-skills",
+  "repository": "https://github.com/seoleon/auditor-geo-pro",
+  "license": "MIT",
+  "keywords": ["marketing", "seo", "geo", "aeo", "google-ads", "cold-email", "español"]
+}

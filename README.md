@@ -87,6 +87,16 @@ node src/cli.js ejecutar     # o deja que Chrome escriba las preguntas por ti
 
 Instrucciones completas en [monitor/README.md](monitor/README.md).
 
+## 🧩 Skills de marketing para agentes (`marketing-skills/`) 🆕
+17 skills en español para que Claude Code (o cualquier agente de código) haga marketing: visibilidad en IA, auditoría GEO de páginas, SEO, Google Ads, cold email, anuncios, TAM, enriquecimiento, vídeo y analítica. Versión mejorada e independiente de [graphed-inc/marketing-skills](https://github.com/graphed-inc/marketing-skills): sin plataforma obligatoria, vía gratuita primero (usa esta app y `monitor/`), coste anunciado antes de gastar, nada enviado sin aprobación y RGPD/LSSI incluidos.
+
+```bash
+/plugin marketplace add seoleon/auditor-geo-pro
+/plugin install marketing-skills-es@auditor-geo-pro
+```
+
+Catálogo y diferencias con la original en [marketing-skills/README.md](marketing-skills/README.md).
+
 ## ⌨️ Atajos de teclado
 
 | Atajo | Acción |
@@ -147,6 +157,8 @@ sw.js                  # Service worker para uso offline
 icons/icon.svg         # Icono de la app
 tests/                 # Pruebas end-to-end de la app, del rastreador y del Worker
 monitor/               # geo-monitor: preguntas semanales a las versiones gratuitas de ChatGPT, Claude, Gemini, Perplexity y Google AI Mode
+marketing-skills/      # 17 skills de marketing para agentes de código (plugin de Claude Code)
+.claude-plugin/        # Marketplace de Claude Code que publica marketing-skills/
 .github/workflows/     # Pruebas en CI, despliegue a GitHub Pages y monitor GEO (modo API, opcional)
 ```
 
