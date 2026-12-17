@@ -88,3 +88,44 @@ Se cambian los H2 a la pregunta que haría un comprador y la primera frase pasa 
 El rastreo se queda en 8 hasta que se resuelvan Bing e IndexNow (F-020, F-021). El H1 sigue siendo el nombre de la categoría y no una pregunta, porque es una página de venta.
 
 **Lista para revisar y publicar** una vez aplicada la plantilla.
+
+## Ampliación del paso 3 (F-025): pádel o tenis, duración de la suela y cuándo cambiarlas
+
+Añadido el 17-12-2026. Viene de `fanout-map.md`: G5 no llega a 4 preguntas distintas, así que se pliega en esta colección. Las preguntas van en el metafield `custom.faq` y se muestran debajo de la rejilla y la tabla (`_tema-03-colecciones.md`, paso 7). Con la caja de respuesta suman la pregunta principal más 3, así que la colección lleva FAQPage.
+
+**Ojo:** la colección incluye hoy zapatillas de tenis para tierra batida (ver `_sitio-rastreo-y-catalogo.md`). La primera pregunta desaconseja usarlas para pádel, así que hay que corregir antes la condición de la colección. Si no, la página contradice su propia rejilla.
+
+### Preguntas (`custom.faq`)
+
+```json
+[
+  {
+    "q": "¿Puedo jugar al pádel con zapatillas de tenis?",
+    "a": "Se puede, pero no es lo ideal. Las zapatillas de tenis están pensadas para pista dura o tierra batida; en el césped artificial con arena del pádel agarran menos y la suela se gasta antes. Unas de pádel, con suela de espiga, omni o mixta, sujetan mejor en los apoyos laterales."
+  },
+  {
+    "q": "¿Qué suela dura más: espiga, omni o mixta?",
+    "a": "No hay una respuesta única: las guías de tiendas no se ponen de acuerdo y la duración depende sobre todo de la pista y de cuánto juegues. Fíjate en el material de la suela que indica cada ficha, por ejemplo la goma Duralast de las Wilson Hurakn Pro V2."
+  },
+  {
+    "q": "¿Cuándo cambiar las zapatillas de pádel?",
+    "a": "Cuando la suela pierde el dibujo en la zona de apoyo o notas que resbalas en los giros. También cuando la zapatilla deja de sujetar el pie: si el talón se mueve o el pie se va de lado en los frenazos, la sujeción ya no protege el tobillo."
+  }
+]
+```
+
+### Fuentes
+
+- PadelPoint, diferencias entre zapatillas de pádel y de tenis: https://www.tiendapadelpoint.com/diferencias-zapatillas-padel-vs-tenis-avanzado (consultado el 17-12-2026)
+- PadelPoint, durabilidad de la suela clay, omni y mixta: https://www.tiendapadelpoint.com/durabilidad-suela-clay-omni-mixta-zapatillas-padel (consultado el 17-12-2026)
+- Padeladdict, tipos de suela en el calzado de pádel: https://www.padeladdict.com/tipos-de-suela-en-calzado-de-padel/ (consultado el 17-12-2026)
+- Decathlon, cómo elegir zapatillas para jugar al pádel: https://www.decathlon.es/es/c/htc/como-elegir-zapatillas-para-jugar-al-padel_af8ce728-bde0-45d7-bb8d-69cb645cc8bb (consultado el 17-12-2026)
+
+Son guías de tiendas y fabricantes, con interés comercial, y no coinciden del todo. Por eso las respuestas no dan cifras de duración. Antes de publicar, abrir cada enlace y confirmar lo citado.
+
+### Puntuación prevista con la ampliación
+
+| | Total | Extracción | Evidencia | Entidad | Datos estr. | Frescura | Rastreo | Fan-out |
+|---|---|---|---|---|---|---|---|---|
+| Después del paso 2 | 69 | 20 | 10 | 9 | 11 | 7 | 8 | 4 |
+| Con F-025 | 76 | 23 | 11 | 9 | 15 | 7 | 8 | 5 |

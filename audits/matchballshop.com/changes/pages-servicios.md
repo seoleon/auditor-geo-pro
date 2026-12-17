@@ -64,3 +64,36 @@ Se quita el bloque «Venta de productos»: su contenido (marcas, raquetas de pru
 | Después | 65 | 18 | 6 | 11 | 13 | 6 | 8 | 3 |
 
 **No está lista para publicar:** tiene marcadores [VERIFY] abiertos.
+
+## Ampliación del paso 3 (F-027): precios del encordado y del grip
+
+Añadido el 17-12-2026. Viene de `fanout-map.md`: «cuánto cuesta encordar una raqueta» es una subconsulta observada, y la página no la responde. Es la parte que no se puede redactar sin la tienda: los precios no están en ninguna página del sitio.
+
+Añadir después de «¿Cuánto tarda el encordado de raquetas?»:
+
+```html
+<h2>¿Cuánto cuesta encordar una raqueta en MatchBallShop?</h2>
+<p>[VERIFY: frase de respuesta directa con el precio del encordado estándar, por ejemplo «X € con el cordaje de la casa; si traes tu cordaje, Y €»]</p>
+<table>
+  <thead><tr><th>Servicio</th><th>Plazo</th><th>Precio</th></tr></thead>
+  <tbody>
+    <tr><td>Encordado de tenis con cordaje de la tienda</td><td>24 horas</td><td>[VERIFY]</td></tr>
+    <tr><td>Encordado de tenis con cordaje propio</td><td>24 horas</td><td>[VERIFY]</td></tr>
+    <tr><td>Encordado exprés</td><td>[VERIFY: plazo]</td><td>[VERIFY]</td></tr>
+    <tr><td>Encordado de squash</td><td>[VERIFY]</td><td>[VERIFY: ¿se ofrece?]</td></tr>
+    <tr><td>Cambio de grip o de overgrip</td><td>[VERIFY]</td><td>[VERIFY]</td></tr>
+    <tr><td>Antivibrador</td><td>Al momento</td><td>[VERIFY]</td></tr>
+  </tbody>
+</table>
+<p>Precios actualizados el [VERIFY: fecha]. ¿Cada cuánto conviene encordar? Lo explicamos en la guía <a href="/blogs/guias/cada-cuanto-encordar-raqueta">cada cuánto encordar la raqueta</a>.</p>
+```
+
+**Notas:**
+
+- La fila del antivibrador puede enlazar al producto [Antivibradores Babolat Aero Damp x2](/products/antivibradores-de-tenis-babolat-aero-damp-x2), que está en el catálogo.
+- El enlace a la guía G6 (`fanout-pages/cada-cuanto-encordar-raqueta.md`) se activa cuando la guía esté publicada.
+- **FAQPage:** cuando los precios estén rellenos, sustituir en el FAQPage la pregunta «¿Cómo es la atención postventa?» por «¿Cuánto cuesta encordar una raqueta en MatchBallShop?». Es la que más se busca. Mientras falten los precios, la pregunta no entra en el schema.
+- **`brand-facts.md`:** apuntar los precios también ahí, que es la fuente única de datos de la marca, y en `llms-propuesto.txt`.
+
+**Puntuación prevista con los precios:** 71 (Evidencia de 6 a 10, Fan-out de 3 a 5).
+

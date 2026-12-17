@@ -65,8 +65,10 @@ Configuración > Datos personalizados. Se crean las definiciones antes de tocar 
 
 - [ ] Colecciones: `custom.respuesta_pregunta`, `custom.respuesta`, `custom.datos_clave`, `custom.tabla`, `custom.actualizado`. `changes/_tema-03-colecciones.md`, paso 1.
 - [ ] Colecciones: `custom.ver_tambien` (enlace, lista). `_tema-06`, cambio 4.
+- [ ] Colecciones: `custom.faq` (JSON). `_tema-03-colecciones.md`, paso 7.
 - [ ] Productos: `custom.resumen_pregunta`, `custom.resumen`, `custom.faq`, `custom.actualizado` y los demás de `changes/_tema-04-fichas-producto.md`, cambio 2.
 - [ ] Productos: `custom.coleccion_principal` (referencia a colección). `_tema-06`, cambio 6.
+- [ ] Productos: cargar resumen y datos clave en 177 fichas. Revisar `changes/metafields-productos.csv`, ejecutar `changes/metafields-aplicar.mjs` con `--limite 5`, comprobar y ejecutar el resto. Corregir antes el «Público» de 3 zapatillas Adidas. `changes/metafields-productos.md`.
 - [ ] Páginas: los de `changes/_tema-05-paginas.md`, paso 1.
 
 ## Fase 5. Código del tema (en la copia)
@@ -130,10 +132,11 @@ Configuración > Datos personalizados. Se crean las definiciones antes de tocar 
 
 **Ampliaciones de páginas existentes (del paso 3):**
 
-- [ ] Raquetas junior: tallas por estatura y FAQPage. F-024.
-- [ ] Zapatillas de pádel: «¿de pádel o de tenis?» y «¿qué suela dura más?». F-025.
-- [ ] Zapatillas de tenis: pista interior y duración. F-026.
-- [ ] ⏳ Servicios: precios de encordado, cambio de grip y antivibrador. F-027.
+- [ ] Snippet `collection-faq.liquid` y FAQPage en el JSON-LD de colección. `_tema-03-colecciones.md`, paso 7.
+- [ ] Raquetas junior: tallas por estatura y 4 preguntas en `custom.faq`. Revisar antes la ficha de la Babolat Aero Junior 26. F-024.
+- [ ] Zapatillas de pádel: 3 preguntas en `custom.faq`. Sacar antes de la colección las zapatillas de tierra batida de tenis. F-025.
+- [ ] Zapatillas de tenis: 3 preguntas en `custom.faq`. F-026.
+- [ ] ⏳ Servicios: rellenar la tabla de precios de encordado, cambio de grip y antivibrador; después, cambiar la FAQPage como indica el archivo. F-027, `pages-servicios.md`.
 
 **Fichas sin descripción:**
 
@@ -168,18 +171,19 @@ Configuración > Datos personalizados. Se crean las definiciones antes de tocar 
 
 ## Fase 9. Guías (paso 3)
 
-- [ ] ⏳ Cerrar los `[VERIFY]` de las 5 guías:
+- [ ] ⏳ Cerrar los `[VERIFY]` de las 7 guías:
   - autor y credenciales;
+  - el precio del encordado en G6;
   - la regla del dedo para el grip;
   - la ficha de la Adidas Drive 2026.
 - [ ] Abrir cada fuente externa y confirmar que dice lo que se cita.
-- [ ] Crear el blog `guias` y publicar las 5 guías con su JSON-LD. `fanout-pages/*.md` y `sitemap-additions.md`, punto 1.
-- [ ] Añadir los 18 enlaces internos hacia las guías. `sitemap-additions.md`, punto 2.
-- [ ] Añadir los enlaces a guías en «Ver también» de palas, raquetas y pickleball.
+- [ ] Crear el blog `guias` y publicar las 7 guías con su JSON-LD. `fanout-pages/*.md` y `sitemap-additions.md`, punto 1.
+- [ ] Añadir los 26 enlaces internos hacia las guías. `sitemap-additions.md`, punto 2.
+- [ ] Añadir los enlaces a guías en «Ver también» de palas, raquetas, pickleball y squash.
 
 ## Fase 10. Buscadores y asistentes
 
-- [ ] ⏳ `llms.txt`: comprobar si Shopify deja editarlo. Si no, publicar `llms-propuesto.txt` como página. Añadir las FAQ de las guías y de las fichas. F-019, `_sitio-rastreo-y-catalogo.md`.
+- [ ] ⏳ `llms.txt`: comprobar si Shopify deja editarlo. Si no, publicar `llms-propuesto.txt` como página. Ya lleva las FAQ de las 7 guías y de 3 colecciones: quitar las guías que no estén publicadas todavía. F-019, `_sitio-rastreo-y-catalogo.md`.
 - [ ] 🔒 robots.txt: decidir sobre los bots de entrenamiento (hoy permitidos; no se cambia nada sin decisión). F-022.
 - [ ] Google Search Console: volver a enviar `sitemap.xml`.
 - [ ] 🧱 Bing Webmaster Tools: verificar e importar desde GSC (necesita la cuenta de Microsoft de la tienda). F-020.
@@ -218,6 +222,7 @@ Sin estos datos, los textos que los usan se quedan con `[VERIFY]` y no se public
 | Descuento para socios de clubs y cómo se acredita | `pages-clubs.md` |
 | Dirección real de cada club; autorización de los jugadores que aparecen como clientes | `pages-nuestros-clientes.md` |
 | Autor y credenciales para las guías; regla del dedo para el grip | `fanout-pages/*.md` |
+| Público correcto de 3 zapatillas Adidas (CourtJam Control W, Adizero Club K) | `metafields-productos.md` |
 | Datos legales: razón social, NIF, domicilio, registro; texto de cookies; métodos de pago; empleo | `_tema-06`, cambio 1 |
 | Fabricante de los productos Lacoste (Lacoste o Tecnifibre) | `_tema-06`, cambio 8 |
 | Condiciones de las colecciones automáticas de squash y pickleball | `_sitio-colecciones-vacias.md`, `_sitio-natacion-y-tenis-de-mesa.md` |

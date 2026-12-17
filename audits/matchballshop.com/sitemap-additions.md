@@ -13,6 +13,8 @@ Todas van en un blog nuevo de Shopify, `guias` (Tienda online > Entradas de blog
 | Pádel | `/blogs/guias/palas-de-padel-2026` | `fanout-pages/palas-de-padel-2026.md` | palas de pádel 2026 | G3 (80) |
 | Tenis | `/blogs/guias/como-elegir-raqueta-de-tenis` | `fanout-pages/como-elegir-raqueta-de-tenis.md` | cómo elegir raqueta de tenis | G4 (88) |
 | Pickleball | `/blogs/guias/pickleball-vs-padel` | `fanout-pages/pickleball-vs-padel.md` | diferencias entre pickleball y pádel | G8 (77) |
+| Tenis y servicios | `/blogs/guias/cada-cuanto-encordar-raqueta` | `fanout-pages/cada-cuanto-encordar-raqueta.md` | cada cuánto encordar la raqueta | G6 (63) |
+| Squash | `/blogs/guias/como-elegir-raqueta-de-squash` | `fanout-pages/como-elegir-raqueta-de-squash.md` | cómo elegir raqueta de squash | G7 (75) |
 
 Cada consulta principal es distinta de las de las 781 URLs actuales (ver `fanout-coverage.csv`). Ninguna de las 5 guías comparte consulta con otra.
 
@@ -40,6 +42,14 @@ Cada consulta principal es distinta de las de las 781 URLs actuales (ver `fanout
 | `/products/raqueta-tenis-mujer-tecnifibre-tempo-team-270g-grip-2` | `/blogs/guias/como-elegir-raqueta-de-tenis` | qué peso de raqueta elegir |
 | `/collections/pickleball` | `/blogs/guias/pickleball-vs-padel` | diferencias entre pickleball y pádel |
 | `/pages/deportes` | `/blogs/guias/pickleball-vs-padel` | qué es el pickleball |
+| `/pages/servicios` | `/blogs/guias/cada-cuanto-encordar-raqueta` | cada cuánto encordar la raqueta |
+| `/collections/raquetas-de-tenis-2` | `/blogs/guias/cada-cuanto-encordar-raqueta` | qué tensión de cordaje usar |
+| `/collections/accesorios-tenis` | `/blogs/guias/cada-cuanto-encordar-raqueta` | guía de cordajes y encordado |
+| `/products/antivibradores-de-tenis-babolat-aero-damp-x2` | `/blogs/guias/cada-cuanto-encordar-raqueta` | cada cuánto cambiar el cordaje |
+| `/collections/raquetas-de-squash-1` | `/blogs/guias/como-elegir-raqueta-de-squash` | guía para elegir raqueta de squash |
+| `/collections/squash-1` | `/blogs/guias/como-elegir-raqueta-de-squash` | cómo elegir tu raqueta de squash |
+| `/products/raqueta-squash-tecnifibre-carboflex-neo-125` | `/blogs/guias/como-elegir-raqueta-de-squash` | qué peso de raqueta de squash elegir |
+| `/pages/deportes` | `/blogs/guias/como-elegir-raqueta-de-squash` | guía de squash |
 
 En las colecciones, el enlace va en la descripción, justo después del bloque de respuesta propuesto en `changes/collections-*.md`. En las fichas de producto va dentro del bloque de FAQ. Un enlace por página de destino y por página de origen.
 
@@ -47,7 +57,7 @@ Todas las URLs de origen y de destino internas existen en el sitemap actual (com
 
 ## 3. Después de publicar
 
-1. Añade a `/llms.txt` (sobre `llms-propuesto.txt`) una sección «Guías» con las 5 URLs y, debajo de cada una, sus 4 preguntas del FAQPage con la respuesta corta.
+1. Publica `/llms.txt` con la sección «Guías» de `changes/llms-propuesto.txt`, que ya lleva las 7 URLs y sus preguntas del FAQPage con la respuesta corta. Quita de ahí las guías que aún no estén publicadas.
 2. Reenvía el sitemap por IndexNow con `indexnow/submit-indexnow.mjs`, una vez publicado el archivo de clave (F-020 sigue bloqueado, ver `implementation-log.md`). No se ha enviado nada.
 3. Reenvía el sitemap en Google Search Console y en Bing Webmaster Tools.
 
@@ -62,8 +72,10 @@ Es una puntuación prevista sobre el borrador. Rastreabilidad sube a 10 cuando l
 | G2 codo de tenista | 25 | 16 | 11 | 15 | 10 | 7 | 5 | 89 | No, autor en `[VERIFY]` |
 | G3 palas 2026 | 25 | 16 | 11 | 15 | 10 | 7 | 5 | 89 | No, autor y ficha de la Adidas Drive 2026 en `[VERIFY]` |
 | G8 pickleball vs pádel | 25 | 16 | 11 | 15 | 10 | 7 | 5 | 89 | No, autor en `[VERIFY]` |
+| G6 cada cuánto encordar | 25 | 15 | 11 | 15 | 10 | 7 | 5 | 88 | No, autor y precio del encordado en `[VERIFY]` |
+| G7 raqueta de squash | 25 | 16 | 11 | 15 | 10 | 7 | 5 | 89 | No, autor en `[VERIFY]` |
 
-Las cinco pasan del umbral de 80 en contenido. Ninguna está lista para publicar mientras tenga marcas `[VERIFY]` abiertas.
+Las siete pasan del umbral de 80 en contenido. G6 y G7 se redactaron en la segunda tanda: el gap de G6 puntuaba 63 porque dependía de datos del encordador, y la guía lo resuelve con reglas de fabricantes citadas y deja el precio en `[VERIFY]`. Ninguna está lista para publicar mientras tenga marcas `[VERIFY]` abiertas.
 
 Por qué no llegan a la nota máxima:
 
@@ -103,8 +115,11 @@ Por qué no llegan a la nota máxima:
 
 | Archivo | Qué falta |
 |---|---|
-| Las 5 guías | Autor y credenciales para la firma |
+| Las 7 guías | Autor y credenciales para la firma |
+| `cada-cuanto-encordar-raqueta.md` | Precio del encordado estándar y exprés, con y sin cordaje propio |
 | `como-elegir-raqueta-de-tenis.md` | Confirmar con el equipo de la tienda la regla del dedo para elegir la talla de grip |
 | `palas-de-padel-2026.md` | Forma, balance y peso de la Adidas Drive 2026: la ficha no los trae (completar también la ficha) |
 
-**Estilo.** Las 5 guías tienen 0 rayas largas (—). Las cajas de respuesta tienen entre 55 y 57 palabras.
+**G6 y G7.** Fuentes: guías de Wilson y Decathlon (encordado), HEAD, Decathlon y World Squash (squash). Las 6 raquetas de squash y el pack HEAD Spark Elite se comprobaron contra su ficha el 17-12-2026. Los JSON-LD se generaron y se volvieron a parsear igual que los de las 5 primeras. Cajas de respuesta: 49 palabras (G6) y 58 (G7).
+
+**Estilo.** Las 7 guías tienen 0 rayas largas. Las cajas de respuesta tienen entre 49 y 58 palabras.

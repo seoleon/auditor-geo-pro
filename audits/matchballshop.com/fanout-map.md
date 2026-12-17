@@ -208,4 +208,6 @@ Puntuación de 0 a 100: relevancia para la intención de compra (40), fuerza de 
 
 **Propuesta: redactar las 5 primeras (G1, G4, G2, G3 y G8).** G7 y G6 quedan para una segunda tanda: G7 tiene poco catálogo y G6 depende de datos que solo tiene el encordador. G5 no se redacta como página (ver F-025).
 
+**Estado (17-12-2026):** redactadas las 7. G1, G4, G2, G3 y G8 en la primera tanda; G6 y G7 en la segunda (`fanout-pages/cada-cuanto-encordar-raqueta.md` y `fanout-pages/como-elegir-raqueta-de-squash.md`). G6 deja el precio del encordado en `[VERIFY]`. G5 está plegada en `/collections/zapatillas-de-padel-1` (F-025). Las ampliaciones `partial` F-024 a F-027 están escritas en sus `changes/*.md`.
+
 Pendiente de aprobación antes de escribir `fanout-pages/`.

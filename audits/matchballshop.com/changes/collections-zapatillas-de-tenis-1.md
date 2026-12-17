@@ -97,3 +97,41 @@ Se cambian los H2 a la pregunta que haría un comprador y la primera frase pasa 
 El rastreo se queda en 8 hasta que se resuelvan Bing e IndexNow (F-020, F-021). El H1 sigue siendo el nombre de la categoría y no una pregunta, porque es una página de venta.
 
 **Lista para revisar y publicar** una vez aplicada la plantilla.
+
+## Ampliación del paso 3 (F-026): pista interior, duración y uso en pádel
+
+Añadido el 17-12-2026. Viene de `fanout-map.md`: subconsultas de la semilla de zapatillas de tenis (pista interior o moqueta y duración). Las preguntas van en el metafield `custom.faq` y se muestran debajo de la rejilla y la tabla (`_tema-03-colecciones.md`, paso 7). Con la caja de respuesta suman la pregunta principal más 3, así que la colección lleva FAQPage.
+
+### Preguntas (`custom.faq`)
+
+```json
+[
+  {
+    "q": "¿Qué zapatillas usar en pista interior o moqueta?",
+    "a": "Unas de suela lisa o de goma que no marque, pensadas para superficies interiores. En MatchBallShop, las Adidas Court Team Bounce 2.0 y Forcebounce 2.0 son de ese tipo. Las de tierra batida, con suela de espiga, no están pensadas para moqueta."
+  },
+  {
+    "q": "¿Cuánto duran unas zapatillas de tenis?",
+    "a": "Depende de cuánto juegues, del peso y de la superficie: la pista dura suele gastar más la suela que la tierra batida. Más que contar meses, revisa la suela y la amortiguación. Si el dibujo se ha borrado en la punta o notas el impacto en las rodillas, toca cambiarlas."
+  },
+  {
+    "q": "¿Puedo usar las mismas zapatillas para tenis y pádel?",
+    "a": "Para jugar de vez en cuando, sí; para jugar a menudo, mejor no. Las de tenis están pensadas para pista dura o tierra batida y en el césped artificial del pádel agarran menos. Si juegas a los dos deportes cada semana, conviene tener un par de cada."
+  }
+]
+```
+
+### Fuentes
+
+- Tennis Warehouse Europe, zapatillas para moqueta (suela lisa que no marca): https://www.tenniswarehouse-europe.com/catpage-INDOORM-ES.html (consultado el 17-12-2026)
+- PadelPoint, diferencias entre zapatillas de pádel y de tenis: https://www.tiendapadelpoint.com/diferencias-zapatillas-padel-vs-tenis-avanzado (consultado el 17-12-2026)
+- Fichas de producto de MatchBallShop: Adidas Court Team Bounce 2.0 y Forcebounce 2.0: https://www.matchballshop.com/products/zapatilla-indoor-adidas-court-team-bounce-20-m-1386 (consultado el 17-12-2026)
+
+Son guías de tiendas y fabricantes, con interés comercial, y no coinciden del todo. Por eso las respuestas no dan cifras de duración. Antes de publicar, abrir cada enlace y confirmar lo citado.
+
+### Puntuación prevista con la ampliación
+
+| | Total | Extracción | Evidencia | Entidad | Datos estr. | Frescura | Rastreo | Fan-out |
+|---|---|---|---|---|---|---|---|---|
+| Después del paso 2 | 69 | 20 | 10 | 9 | 11 | 7 | 8 | 4 |
+| Con F-026 | 76 | 23 | 11 | 9 | 15 | 7 | 8 | 5 |

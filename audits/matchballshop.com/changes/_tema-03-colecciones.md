@@ -125,7 +125,7 @@ Añadir al final de la sección de la colección:
 </script>
 ```
 
-Validado: la estructura renderizada con datos de ejemplo es JSON válido en las dos ramas (con y sin metafields). `speakable` y `description` solo salen si la caja de respuesta existe, porque deben apuntar a texto visible. No se añade FAQPage en colecciones: no tienen preguntas con respuesta visible, salvo la de raquetas junior (ver su archivo).
+Validado: la estructura renderizada con datos de ejemplo es JSON válido en las dos ramas (con y sin metafields). `speakable` y `description` solo salen si la caja de respuesta existe, porque deben apuntar a texto visible. FAQPage en colecciones: solo donde haya preguntas visibles con el paso 7 (raquetas junior y zapatillas de pádel y de tenis).
 
 ## Paso 6: textos que nombran marcas sin stock
 
@@ -134,3 +134,50 @@ En las descripciones largas, quitar las marcas que hoy no tienen productos en la
 - `/collections/raquetas-de-tenis-2`: la descripción presenta Yonex y Prince, sin productos disponibles. Quitar esas dos líneas o volver a cargar sus productos.
 - `/collections/accesorios-de-squash`: el título promete «grips, gafas, cordajes y pelotas»; solo hay 2 bolsas Tecnifibre.
 - `/collections/pelotas-de-padel`: la descripción nombra Babolat Gold, Wilson Championship, Head Padel Pro, Bullpadel Premium y Adidas Tour; la colección está vacía.
+
+## Paso 7: preguntas de la colección y FAQPage (F-024, F-025, F-026)
+
+Añadido el 17-12-2026 para las ampliaciones del paso 3. Mismo formato que las preguntas de las fichas (`_tema-04-fichas-producto.md`).
+
+**Metafield:** Colecciones > Agregar definición:
+
+- Nombre: «Preguntas de la colección».
+- Clave: `custom.faq`.
+- Tipo: JSON.
+
+El valor es una lista de objetos `{"q": "pregunta", "a": "respuesta"}`. Los valores de cada colección están en su archivo `collections-<handle>.md`.
+
+**Sección visible:** `snippets/collection-faq.liquid`, renderizado en `sections/main-collection-product-grid.liquid` debajo de la rejilla y de la tabla:
+
+```liquid
+{%- assign faq = collection.metafields.custom.faq.value -%}
+{%- if faq != blank -%}
+<section class="collection-faq page-width">
+  <h2>Preguntas sobre {{ collection.title | downcase | escape }}</h2>
+  {%- for item in faq -%}
+  <h3>{{ item.q | escape }}</h3>
+  <p>{{ item.a | escape }}</p>
+  {%- endfor -%}
+</section>
+{%- endif -%}
+```
+
+**JSON-LD:** en el bloque del paso 5, antes del corchete que cierra `@graph`, añadir:
+
+```liquid
+    {%- assign faq = collection.metafields.custom.faq.value -%}
+    {%- if faq != blank and faq.size >= 3 and collection.metafields.custom.respuesta != blank %},
+    {
+      "@type": "FAQPage",
+      "@id": {{ canonical_url | append: '#faq' | json }},
+      "mainEntity": [
+        { "@type": "Question", "name": {{ collection.metafields.custom.respuesta_pregunta.value | json }}, "acceptedAnswer": { "@type": "Answer", "text": {{ collection.metafields.custom.respuesta.value | json }} } },
+        {%- for item in faq -%}
+        { "@type": "Question", "name": {{ item.q | json }}, "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | json }} } }{% unless forloop.last %},{% endunless %}
+        {%- endfor -%}
+      ]
+    }
+    {%- endif %}
+```
+
+El FAQPage solo sale si hay caja de respuesta y al menos 3 preguntas visibles. Así cumple la regla: la pregunta principal más 3 relacionadas, y todas visibles en la página.
