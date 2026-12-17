@@ -49,7 +49,7 @@ Numeración a continuación de F-028 (`fanout-map.md`).
 | F-031 | Extracción / Fan-out | Las colecciones pilar no tienen enlaces desde el contenido (detalle abajo) | Aplicar los enlaces de `sitemap-additions.md` y los textos de `changes/collections-*.md` con enlaces a subcolecciones | M | No |
 | F-032 | Rastreo | 35 URLs del sitemap sin ningún enlace interno (lista abajo) | Enlazar las que tienen productos; las vacías siguen F-007 (`changes/_sitio-colecciones-vacias.md`) | M | Sí, para ocultar o redirigir colecciones |
 | F-033 | Datos estructurados / Evidencia | 1.394 imágenes únicas de las galerías de producto sin `alt` según el rastreo. En vivo: 1.296 imágenes de 297 productos tienen el `alt` vacío (1.144) o con un nombre interno tipo «media_product-4095» (152) | Aplicar `changes/alt-imagenes-productos.csv` con `changes/alt-imagenes-aplicar.mjs` (Admin API; simulación por defecto). Mejorar a mano el texto de las fichas principales | M | No |
-| F-034 | Extracción | 4 enlaces del menú principal apuntan a URLs de filtro por etiqueta, indexables y con canonical propio | Crear colecciones de marca o enlazar la colección de marca existente (detalle abajo) | M | Sí |
+| F-034 | Extracción | 4 enlaces del menú principal apuntan a URLs de filtro por etiqueta, indexables y con canonical propio | Quitar los 4 enlaces del menú y añadir `noindex, follow` a las URLs filtradas por etiqueta | S | Aprobado: quitar del menú y `noindex` |
 | F-035 | Extracción | 321 fichas de producto sin meta description | Meta description de respaldo en el tema (`changes/_tema-06-pie-menu-y-enlaces.md`, cambio 7) | S | No |
 | F-037 | Evidencia / Extracción | Las 321 fichas sin meta description tienen además la descripción vacía (comprobado en el `.js` de cada una): página sin texto propio | Escribir la descripción de cada una con los datos del fabricante, empezando por las que tienen stock y más visitas [VERIFY: datos de visitas de Analytics o GSC] | L | No |
 | F-036 | Rastreo | 104 fichas de producto a 4 clics o más de la home (6 páginas llegan a 6), sobre todo zapatillas junior y de mujer | Se resuelve con F-031 y con los enlaces entre productos relacionados; revisar después de aplicarlo | M | No |
@@ -136,7 +136,7 @@ Hay dos opciones, y las dos necesitan aprobación:
 - **(a)** Crear colecciones de marca (por ejemplo `palas-de-padel-tecnifibre`), como ya existen para otras marcas, y cambiar el menú.
 - **(b)** Mantener los filtros y añadir `noindex` en el tema cuando `current_tags` no esté vacío.
 
-Recomendación: la (a), porque «palas Tecnifibre» y «zapatillas Lacoste» son consultas de marca con intención de compra.
+**Decisión del 17-12-2026: la (b).** Detrás de los filtros solo hay 0, 1 o 2 productos (las «palas Tecnifibre» son las 2 Lacoste). Una colección de marca sería una página pobre. Los pasos están en `changes/_tema-06-pie-menu-y-enlaces.md`, cambio 8.
 
 ## 4. Archivos de cambios
 
@@ -145,7 +145,8 @@ Recomendación: la (a), porque «palas Tecnifibre» y «zapatillas Lacoste» son
 | F-029, F-030, F-031, F-032 (parte sin aprobación), F-035, F-036 | `changes/_tema-06-pie-menu-y-enlaces.md` |
 | F-033 | `changes/alt-imagenes-productos.csv` y `changes/alt-imagenes-aplicar.mjs` |
 | F-032 (liquidación, aprobado el 17-12-2026) | `changes/_sitio-fusion-liquidacion-outlet.md` |
-| F-032 (Black Friday), F-034 | Necesitan aprobación; sin archivo de cambios |
+| F-032 (Black Friday), F-007 | `changes/_sitio-colecciones-vacias.md` |
+| F-034 (aprobado el 17-12-2026) | `changes/_tema-06-pie-menu-y-enlaces.md`, cambio 8 |
 | F-037 | Trabajo de contenido; sin archivo de cambios |
 
 ## 5. Efecto en el paso 3

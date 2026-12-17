@@ -25,7 +25,7 @@ Shopify solo aplica una redirección cuando la URL de origen da 404. Por eso hay
 
 ## Regla del tema para cualquier colección vacía
 
-Ya está en `_sitio-rastreo-y-catalogo.md`. Va en el `<head>` de `layout/theme.liquid`:
+Ya está en `_sitio-rastreo-y-catalogo.md`. Va en el `<head>` de `layout/theme.liquid`. **Usa la versión combinada de `_tema-06-pie-menu-y-enlaces.md`, cambio 8**, que también cubre los filtros por etiqueta (F-034) y evita dos etiquetas `robots`. La regla sola es:
 
 ```liquid
 {%- if template contains 'collection' and collection.all_products_count == 0 -%}

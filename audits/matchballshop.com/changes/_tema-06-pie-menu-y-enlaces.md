@@ -209,6 +209,44 @@ Ejemplo de resultado para `/products/pelotas-joola-match-3-estrellas`: «Pelotas
 
 Los datos de envío y recogida salen de `brand-facts.md` (política de envíos). Si cambian, hay que actualizar esta frase.
 
+## Cambio 8 (F-034): filtros por etiqueta del menú
+
+Aprobado el 17-12-2026: quitarlos del menú y marcar con `noindex` las URLs de colección filtradas por etiqueta.
+
+**Qué hay detrás de cada filtro.** Comprobado en vivo con las etiquetas de los productos de cada colección:
+
+| Enlace del menú | URL | Productos |
+|---|---|---|
+| Palas de Padel Tecnifibre | `/collections/palas-de-padel/pala-padel-tecnifibre` | 2: Lacoste L.SOFT y L.MAX (fabricante «Tecnifibre» en Shopify) |
+| Paleteros y Mochilas de Padel Tecnifibre | `/collections/paleteros-y-mochilas-de-padel/paletero-padel-tecnifibre` | 1: paletero Lacoste |
+| Zapatillas Tenis Lacoste | `/collections/zapatillas-de-tenis-1/zapatilla-tenis-lacoste` | 1: Lacoste Ultra Clay |
+| Zapatillas de Padel Lacoste | `/collections/zapatillas-de-padel-1/zapatilla-padel-lacoste` | 0 |
+
+**Pasos:**
+
+1. **Menú principal:** quitar los 4 enlaces. Los productos siguen en `palas-de-padel`, `paleteros-y-mochilas-de-padel` y `zapatillas-de-tenis-1`, que ya están en el menú.
+2. **Tema:** en `layout/theme.liquid` hay que unir esta regla con la de colecciones vacías de `_sitio-colecciones-vacias.md`, para que no salgan dos etiquetas `robots`. Sustituye aquel bloque por este:
+
+```liquid
+{%- liquid
+  assign robots_noindex = false
+  if template contains 'collection'
+    if collection.all_products_count == 0 or current_tags
+      assign robots_noindex = true
+    endif
+  endif
+-%}
+{%- if robots_noindex -%}
+  <meta name="robots" content="noindex, follow">
+{%- endif -%}
+```
+
+`current_tags` solo tiene valor cuando la URL lleva una etiqueta (`/collections/<handle>/<etiqueta>`). Los filtros de la barra lateral de Dawn usan parámetros `?filter.…`, no rutas, y ya los cubre el canonical de la colección. Con `follow`, Google sigue rastreando los productos enlazados.
+
+3. **Dato de catálogo:** las palas y el paletero Lacoste tienen «Tecnifibre» como fabricante, y por eso el menú los llamaba «Tecnifibre».
+   - Si el producto se vende como Lacoste, cambiar el fabricante a «Lacoste» [VERIFY: cómo quiere la tienda presentar la marca].
+   - Así coinciden el filtro de marca, el schema Product (`brand`) y el texto de las fichas `changes/products-pala-padel-lacoste-l-max.md`.
+
 ## Comprobaciones
 
 - **Liquid:** no se ha ejecutado en la tienda. Los bloques usan solo objetos y filtros estándar de Shopify (`collection.metafields`, `product.collections`, `routes.root_url`, `truncate`, `strip_newlines`). La sintaxis está revisada a mano.
