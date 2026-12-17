@@ -24,7 +24,7 @@ Lo que más pesa para la citación en IA:
 
 1. Las colecciones y páginas clave no reciben enlaces desde el contenido, solo desde el menú (F-031).
 2. `/pages/servicios` (encordado, reparaciones, raquetas de prueba) solo se enlaza desde una imagen de la home sin texto alternativo (F-030).
-3. Hay 35 URLs del sitemap sin ningún enlace interno, entre ellas `/collections/liquidacion` (250 productos o más) y `/collections/productos-nuevos` (129) (F-032).
+3. Hay 35 URLs del sitemap sin ningún enlace interno, entre ellas `/collections/liquidacion` (615 productos) y `/collections/productos-nuevos` (129) (F-032).
 
 ## 2. Hallazgos que ya estaban cubiertos
 
@@ -91,7 +91,7 @@ Recuento de productos con `/collections/<h>/products.json`, comprobado en vivo h
 
 | Con productos (enlazar) | Productos |
 |---|---|
-| `/collections/liquidacion` | 250 o más (el límite de la consulta) |
+| `/collections/liquidacion` | 615 (625 de los 626 productos del catálogo llevan la etiqueta «Liquidacion»). Aprobado: fusionar en outlet |
 | `/collections/productos-nuevos` | 129 |
 | `/collections/ropa-tenis` | 94 |
 | `/collections/ropa-de-tenis-mujer` | 68 |
@@ -144,7 +144,8 @@ Recomendación: la (a), porque «palas Tecnifibre» y «zapatillas Lacoste» son
 |---|---|
 | F-029, F-030, F-031, F-032 (parte sin aprobación), F-035, F-036 | `changes/_tema-06-pie-menu-y-enlaces.md` |
 | F-033 | `changes/alt-imagenes-productos.csv` y `changes/alt-imagenes-aplicar.mjs` |
-| F-032 (liquidación, Black Friday), F-034 | Necesitan aprobación; sin archivo de cambios |
+| F-032 (liquidación, aprobado el 17-12-2026) | `changes/_sitio-fusion-liquidacion-outlet.md` |
+| F-032 (Black Friday), F-034 | Necesitan aprobación; sin archivo de cambios |
 | F-037 | Trabajo de contenido; sin archivo de cambios |
 
 ## 5. Efecto en el paso 3

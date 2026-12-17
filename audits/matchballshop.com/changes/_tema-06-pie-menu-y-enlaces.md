@@ -114,9 +114,9 @@ En negrita, las colecciones que hoy no tienen ningún enlace interno (F-032). Co
 
 `ropa-tenis`, `ropa-de-tenis-hombre` y `ropa-de-tenis-mujer` son subconjuntos de `/collections/ropa` (167 productos), igual que `ropa-de-padel`. No compiten por la misma consulta, porque una busca ropa de tenis y la otra ropa deportiva en general. Enlazarlas no crea canibalización.
 
-**Pendiente de tu decisión (no incluido):**
+**Fuera de este archivo:**
 
-- `/collections/liquidacion` (250 productos o más) y `/collections/outlet` (154) comparten 57 productos y tienen la misma intención: ofertas. Hay que decidir si se enlaza liquidación, si se fusiona con outlet o si se oculta. Los 4 productos Speedo y las pelotas Joola huérfanos solo están en liquidación.
+- `/collections/liquidacion`: aprobado fusionarla en outlet. Los pasos están en `_sitio-fusion-liquidacion-outlet.md`.
 - Las colecciones de Black Friday (6 con productos) son de temporada. Lo normal es dejarlas sin enlazar fuera de campaña. Entran en la decisión de F-007.
 - `/collections/mas-vendidos` tiene 3 productos. Enlazarla mostraría una lista pobre. Mejor rellenarla o dejarla.
 
