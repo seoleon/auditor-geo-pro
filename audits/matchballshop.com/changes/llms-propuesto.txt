@@ -1,0 +1,40 @@
+# MatchBallShop
+
+> MatchBallShop es una tienda especializada en deportes de raqueta con tienda física en Barcelona desde 1997 y venta online en matchballshop.com. Vende raquetas, palas, zapatillas, ropa y accesorios de tenis, pádel, squash, pickleball y racketball, y encorda raquetas en 24 horas.
+
+## Datos clave
+
+- Fundada el 1 de marzo de 1997 en Barcelona por la familia Selga (fundador: Jaume Selga).
+- Tienda: C/ Comte d'Urgell, 109, 08011 Barcelona. Teléfono: 93 323 43 37.
+- Horario: lunes a viernes de 10 a 14 h y de 16 a 20 h; sábados de 10 a 14 h.
+- Atención online: 607 661 172 (de 10 a 14 h), hola@matchballshop.com.
+- Envío MRW a domicilio en 24-48 h; los pedidos hechos antes de las 16 h salen el mismo día. Recogida gratis en tienda.
+- Cambios y devoluciones: 30 días naturales.
+- Marcas: Head, Babolat, Wilson, Tecnifibre, Dunlop, Bullpadel, Nox, Adidas, K-Swiss, Lacoste, Royal Padel, Endless, Joola y Diadem.
+
+## Preguntas frecuentes
+
+- ¿Cuánto tarda el encordado? En 24 horas, con servicio exprés disponible.
+- ¿Puedo probar una raqueta antes de comprarla? Sí, hay raquetas de prueba en la tienda.
+- ¿Cuánto tarda un pedido? 24-48 h con MRW a domicilio; 48-72 h en oficina MRW.
+- ¿Cuánto cuesta el envío? Se calcula al pagar según destino, peso e importe. La recogida en tienda es gratis.
+- ¿Cuánto tiempo tengo para devolver un producto? 30 días naturales, sin usar y con etiquetas.
+- ¿Qué ventajas tienen los socios de clubs? Precios especiales y descuentos en los 16 clubs colaboradores de Cataluña.
+
+## Guías de compra
+
+- [Palas de pádel: cómo elegir según tu nivel](https://www.matchballshop.com/collections/palas-de-padel)
+- [Raquetas de tenis: cabeza, peso y cordaje](https://www.matchballshop.com/collections/raquetas-de-tenis-2)
+- [Raquetas de tenis junior: talla por edad y estatura](https://www.matchballshop.com/collections/raquetas-de-tenis-junior)
+- [Zapatillas de tenis: suela según la pista](https://www.matchballshop.com/collections/zapatillas-de-tenis-1)
+- [Zapatillas de pádel: espiga, omni o mixta](https://www.matchballshop.com/collections/zapatillas-de-padel-1)
+
+## Páginas
+
+- [Quiénes somos](https://www.matchballshop.com/pages/about-us)
+- [Servicios: encordado y reparación](https://www.matchballshop.com/pages/servicios)
+- [Clubs colaboradores](https://www.matchballshop.com/pages/clubs)
+- [Contacto](https://www.matchballshop.com/pages/contacto)
+- [Preguntas frecuentes](https://www.matchballshop.com/pages/preguntas-frecuentes)
+- [Política de envío](https://www.matchballshop.com/policies/shipping-policy)
+- [Política de reembolso](https://www.matchballshop.com/policies/refund-policy)
