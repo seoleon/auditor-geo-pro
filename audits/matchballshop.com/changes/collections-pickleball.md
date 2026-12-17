@@ -23,7 +23,7 @@ Página revisada el 17-12-2026: sin cambios desde la auditoría.
 **`custom.datos_clave`:**
 
 - Marcas disponibles: Joola y Diadem.
-- [VERIFY: quitar de esta colección las 2 palas de tenis de mesa Joola o confirmar que deben estar]
+- ¿Buscas tenis de mesa? Las palas y pelotas Joola están en [Tenis de mesa](/collections/tenis-de-mesa).
 - Recogida gratis en la tienda de C/ Comte d'Urgell, 109, Barcelona.
 - Envío MRW a domicilio en 24-48 h; los pedidos hechos antes de las 16 h salen el mismo día.
 
@@ -38,7 +38,7 @@ Página revisada el 17-12-2026: sin cambios desde la auditoría.
   <p>Para empezar, busca una pala de peso medio con superficie de fibra de vidrio o grafito y un mango cómodo para tu mano. El pickleball se juega en una pista más pequeña que la de tenis, con pelota de plástico perforada y pala lisa. Hoy hay palas de pickleball de Joola y Diadem.</p>
   <ul>
     <li>Marcas disponibles: Joola y Diadem.</li>
-    <li>[VERIFY: quitar de esta colección las 2 palas de tenis de mesa Joola o confirmar que deben estar]</li>
+    <li>¿Buscas tenis de mesa? Las palas y pelotas Joola están en <a href="/collections/tenis-de-mesa">Tenis de mesa</a>.</li>
     <li>Recogida gratis en la tienda de C/ Comte d'Urgell, 109, Barcelona.</li>
     <li>Envío MRW a domicilio en 24-48 h; los pedidos hechos antes de las 16 h salen el mismo día.</li>
   </ul>

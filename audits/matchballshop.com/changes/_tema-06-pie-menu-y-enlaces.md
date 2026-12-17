@@ -20,6 +20,7 @@ Tienda online > Navegación > menú del pie. Hoy tiene 4 columnas. Los cambios:
 | 1 | (nuevo) Servicios | – | Añadir: `/pages/servicios` (F-030) |
 | 1 | (nuevo) Marcas | – | Añadir: `/pages/marcas` (F-030) |
 | 1 | (nuevo) Deportes | – | Añadir: `/pages/deportes` (F-030) |
+| 1 | (nuevo) Natación | – | Añadir: `/collections/natacion` (`_sitio-natacion-y-tenis-de-mesa.md`) |
 | 2 | Envíos y devoluciones | `/policies/shipping-policy` | Ninguno |
 | 2 | Métodos de pago | Vacío (`#`) | Enlazar a una página nueva `/pages/metodos-de-pago` [VERIFY: métodos de pago aceptados] o quitar |
 | 2 | Contacto | `/pages/contacto` | Ninguno |
@@ -100,7 +101,7 @@ Hoy ninguna colección enlaza a otra desde el contenido. Hay que crear un metafi
 | `raqueteros-de-tenis` (13) | **Raqueteros Head → `/collections/raqueteros-de-tenis-head` (5)**; **Raqueteros Babolat → `/collections/raqueteros-de-tenis-babolat` (4)**; **Raqueteros Wilson → `/collections/raqueteros-de-tenis-wilson` (4)**; Mochilas y bolsas de tenis → `/collections/mochilas-y-bolsas-de-tenis` |
 | `ropa-tenis` (94) | **Ropa de tenis de hombre → `/collections/ropa-de-tenis-hombre` (54)**; **Ropa de tenis de mujer → `/collections/ropa-de-tenis-mujer` (68)**; Zapatillas de tenis → `/collections/zapatillas-de-tenis-1` |
 | `ropa-de-padel` (90) | Ropa de pádel de hombre → `/collections/ropa-de-padel-hombre` (66); Ropa de pádel de mujer → `/collections/ropa-de-padel-mujer` (62); Ropa de tenis → `/collections/ropa-tenis` |
-| `pickleball` (8) | Palas de pádel → `/collections/palas-de-padel`; *después de publicar:* Pickleball vs pádel → `/blogs/guias/pickleball-vs-padel` |
+| `pickleball` (6 tras sacar las palas de tenis de mesa) | Palas de pádel → `/collections/palas-de-padel`; Tenis de mesa → `/collections/tenis-de-mesa`; *después de publicar:* Pickleball vs pádel → `/blogs/guias/pickleball-vs-padel` |
 
 En negrita, las colecciones que hoy no tienen ningún enlace interno (F-032). Con esta tabla y el cambio 5 quedan enlazadas todas las huérfanas con productos, salvo las que necesitan aprobación (ver abajo).
 

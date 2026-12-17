@@ -47,6 +47,8 @@ Dato clave: el catálogo tiene 626 productos, y **625 llevan la etiqueta «Liqui
 
 ## Productos que se quedan sin colección enlazada
 
+> **Resuelto el 17-12-2026:** natación y tenis de mesa tienen colección propia. Ver `_sitio-natacion-y-tenis-de-mesa.md`.
+
 Estos 5 productos solo aparecían en liquidación (además de en el sitemap). Al retirarla, siguen sin ninguna colección enlazada:
 
 | Producto | Tipo | Propuesta |
