@@ -49,7 +49,7 @@ Datos copiados de las fichas de producto disponibles el 17-12-2026 («–» = la
 | [Pala de Pádel Adidas Metalbone CTRL 2026](/products/pala-de-padel-adidas-metalbone-ctrl-2026) | Round | Even | 345–360 g + ajuste de 0–11,2 g | – |
 | [Pala de Pádel Adidas Metalbone 2026](/products/pala-de-padel-adidas-metalbone-2026) | Diamante | Head Heavy (alto) | 345 – 360 g (+ hasta ~12 g ajustables) | – |
 | [Pala de Pádel Nox EA10 Ventus Hybrid 12K XTREM 2026](/products/pala-de-padel-nox-ea10-ventus-hybrid-12k-xtrem-2026) | Híbrida | – | 360-375 g | Avanzado / Profesional |
-| [Pala de Pádel Nox AT10 Genius Ultralight by Agustín Tapia](/products/pala-de-padel-nox-at10-genius-ultralight-by-agustin-tapia) | Redonda | Medio | 300-325 g | – |
+| [Pala de Pádel Nox AT10 Genius Ultralight by Agustín Tapia](/products/pala-de-padel-nox-at10-genius-ultralight-by-agustin-tapia) | Redonda | Medio | 300-325 g | Junior (la ficha dice «Género: Niño») |
 | [Pala de Pádel Nox ML10 Pro Cup Rough Surface Edition 2025 de Miguel Lamperti](/products/pala-de-padel-nox-ml10-pro-cup-rough-surface-edition-2025-de-miguel-lamperti) | Redonda | – | 360-375 g | Iniciación, Intermedio, Avanzado |
 | [Wilson Bela Pro V3 pala de Pádel de Fernando Belasteguín](/products/raqueta-de-padel-bela-pro-v3-de-fernando-belasteguin) | Híbrida | 265 mm | 370 g | – |
 | [Bullpadel Neuron 02 Edge Pala de Pádel](/products/bullpadel-neuron-02-edge-pala-de-padel) | Geométrica | ~26 cm | 365-375 g | Profesional |

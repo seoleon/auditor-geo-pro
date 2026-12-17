@@ -48,9 +48,10 @@ Numeración a continuación de F-028 (`fanout-map.md`).
 | F-030 | Entidad / Rastreo | `/pages/servicios`, `/pages/deportes`, `/pages/marcas` y `/pages/productos` solo tienen un enlace entrante: una imagen del banner de la home con `alt` vacío | Añadir las 4 al menú del pie y poner `alt` descriptivo a las imágenes del banner | S | No |
 | F-031 | Extracción / Fan-out | Las colecciones pilar no tienen enlaces desde el contenido (detalle abajo) | Aplicar los enlaces de `sitemap-additions.md` y los textos de `changes/collections-*.md` con enlaces a subcolecciones | M | No |
 | F-032 | Rastreo | 35 URLs del sitemap sin ningún enlace interno (lista abajo) | Enlazar las que tienen productos; las vacías siguen el criterio de F-005 | M | Sí, para ocultar o redirigir colecciones |
-| F-033 | Datos estructurados / Evidencia | 1.394 imágenes únicas de las galerías de producto sin `alt` | Rellenar el texto alternativo de cada medio (Productos > imagen > Añadir texto alternativo) con el patrón «Marca Modelo, vista». Empezar por las 12 fichas de `changes/products-*.md` | L | No |
+| F-033 | Datos estructurados / Evidencia | 1.394 imágenes únicas de las galerías de producto sin `alt` según el rastreo. En vivo: 1.296 imágenes de 297 productos tienen el `alt` vacío (1.144) o con un nombre interno tipo «media_product-4095» (152) | Aplicar `changes/alt-imagenes-productos.csv` con `changes/alt-imagenes-aplicar.mjs` (Admin API; simulación por defecto). Mejorar a mano el texto de las fichas principales | M | No |
 | F-034 | Extracción | 4 enlaces del menú principal apuntan a URLs de filtro por etiqueta, indexables y con canonical propio | Crear colecciones de marca o enlazar la colección de marca existente (detalle abajo) | M | Sí |
-| F-035 | Extracción | 321 fichas de producto sin meta description | Plantilla de respaldo en el tema: si la ficha no tiene meta description, usar las primeras 155 letras de la respuesta `custom.respuesta` (F-004) | S | No |
+| F-035 | Extracción | 321 fichas de producto sin meta description | Meta description de respaldo en el tema (`changes/_tema-06-pie-menu-y-enlaces.md`, cambio 7) | S | No |
+| F-037 | Evidencia / Extracción | Las 321 fichas sin meta description tienen además la descripción vacía (comprobado en el `.js` de cada una): página sin texto propio | Escribir la descripción de cada una con los datos del fabricante, empezando por las que tienen stock y más visitas [VERIFY: datos de visitas de Analytics o GSC] | L | No |
 | F-036 | Rastreo | 104 fichas de producto a 4 clics o más de la home (6 páginas llegan a 6), sobre todo zapatillas junior y de mujer | Se resuelve con F-031 y con los enlaces entre productos relacionados; revisar después de aplicarlo | M | No |
 
 ### F-029: enlaces del pie
@@ -137,12 +138,21 @@ Hay dos opciones, y las dos necesitan aprobación:
 
 Recomendación: la (a), porque «palas Tecnifibre» y «zapatillas Lacoste» son consultas de marca con intención de compra.
 
-## 4. Efecto en el paso 3
+## 4. Archivos de cambios
+
+| Fix | Archivo |
+|---|---|
+| F-029, F-030, F-031, F-032 (parte sin aprobación), F-035, F-036 | `changes/_tema-06-pie-menu-y-enlaces.md` |
+| F-033 | `changes/alt-imagenes-productos.csv` y `changes/alt-imagenes-aplicar.mjs` |
+| F-032 (liquidación, Black Friday), F-034 | Necesitan aprobación; sin archivo de cambios |
+| F-037 | Trabajo de contenido; sin archivo de cambios |
+
+## 5. Efecto en el paso 3
 
 - **Enlaces de las guías:** en `sitemap-additions.md`, `/pages/servicios` aparece como origen de un enlace a la guía de raquetas. Hoy esa página está casi aislada, así que el enlace pesa poco hasta que se aplique F-030.
 - **Puntuaciones:** las guías no cambian. Sí cambia la parte de rastreo de las colecciones pilar: hoy se llega a ellas, pero solo desde el menú.
 
-## 5. Notas de verificación
+## 6. Notas de verificación
 
 **Comprobado directamente:**
 
