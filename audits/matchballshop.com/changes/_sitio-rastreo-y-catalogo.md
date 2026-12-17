@@ -4,6 +4,8 @@ Fixes: F-007, F-019, F-020, F-021, F-022, F-023. Ninguno se ha aplicado: afectan
 
 ## F-007: colecciones vacías (necesita aprobación)
 
+> **Actualizado el 17-12-2026:** son 59 colecciones vacías en todo el sitio, no 10. Las decisiones y los pasos para las 59 están en `_sitio-colecciones-vacias.md`. Esta sección queda como referencia de las 10 del alcance inicial.
+
 Comprobado el 17-12-2026 con `/collections/<handle>/products.json`. Estas 10 colecciones del alcance tienen 0 productos, y también sus subcolecciones por marca:
 
 | Colección | Subcolecciones comprobadas (también a 0) | Causa |

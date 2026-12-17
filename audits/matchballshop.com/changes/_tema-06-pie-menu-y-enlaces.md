@@ -57,10 +57,10 @@ Tienda online > Navegación > menú principal. Seis enlaces tienen un texto que 
 | Ver más | `/collections/padel-1` | Todo el pádel |
 | Ver más | `/collections/tenis` | Todo el tenis |
 | Ver más | `/collections/squash-1` | Todo el squash |
-| Ver más | `/collections/beach-tennis` | Beach tennis (la colección está vacía; ver F-007) |
+| Ver más | `/collections/beach-tennis` | Quitar el enlace: beach tennis se retira (`_sitio-colecciones-vacias.md`, grupo B) |
 | Head, Tecnifibre, Babolat, Wilson, Yonex | `/collections/mochilas-y-bolsas-de-tenis-<marca>` | Mochilas de tenis Head, Mochilas de tenis Tecnifibre, y así con cada marca |
 
-Los enlaces del menú a colecciones vacías (pelotas, cordajes, grips, frontenis y otras) se tratan en F-007, que necesita aprobación. No se tocan aquí.
+Los 40 enlaces del menú a colecciones vacías se quitan según `_sitio-colecciones-vacias.md` (F-007, aprobado el 17-12-2026).
 
 ## Cambio 4 (F-031 y F-032): bloque «Ver también» en las colecciones
 

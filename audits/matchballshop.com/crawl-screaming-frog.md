@@ -47,7 +47,7 @@ Numeración a continuación de F-028 (`fanout-map.md`).
 | F-029 | Rastreo | El pie de las 914 páginas tiene enlaces rotos o vacíos (detalle abajo) | Corregir el menú del pie en Tienda online > Navegación | S | No |
 | F-030 | Entidad / Rastreo | `/pages/servicios`, `/pages/deportes`, `/pages/marcas` y `/pages/productos` solo tienen un enlace entrante: una imagen del banner de la home con `alt` vacío | Añadir las 4 al menú del pie y poner `alt` descriptivo a las imágenes del banner | S | No |
 | F-031 | Extracción / Fan-out | Las colecciones pilar no tienen enlaces desde el contenido (detalle abajo) | Aplicar los enlaces de `sitemap-additions.md` y los textos de `changes/collections-*.md` con enlaces a subcolecciones | M | No |
-| F-032 | Rastreo | 35 URLs del sitemap sin ningún enlace interno (lista abajo) | Enlazar las que tienen productos; las vacías siguen el criterio de F-005 | M | Sí, para ocultar o redirigir colecciones |
+| F-032 | Rastreo | 35 URLs del sitemap sin ningún enlace interno (lista abajo) | Enlazar las que tienen productos; las vacías siguen F-007 (`changes/_sitio-colecciones-vacias.md`) | M | Sí, para ocultar o redirigir colecciones |
 | F-033 | Datos estructurados / Evidencia | 1.394 imágenes únicas de las galerías de producto sin `alt` según el rastreo. En vivo: 1.296 imágenes de 297 productos tienen el `alt` vacío (1.144) o con un nombre interno tipo «media_product-4095» (152) | Aplicar `changes/alt-imagenes-productos.csv` con `changes/alt-imagenes-aplicar.mjs` (Admin API; simulación por defecto). Mejorar a mano el texto de las fichas principales | M | No |
 | F-034 | Extracción | 4 enlaces del menú principal apuntan a URLs de filtro por etiqueta, indexables y con canonical propio | Crear colecciones de marca o enlazar la colección de marca existente (detalle abajo) | M | Sí |
 | F-035 | Extracción | 321 fichas de producto sin meta description | Meta description de respaldo en el tema (`changes/_tema-06-pie-menu-y-enlaces.md`, cambio 7) | S | No |
@@ -104,7 +104,7 @@ Recuento de productos con `/collections/<h>/products.json`, comprobado en vivo h
 | `/collections/raqueteros-de-tenis-black-friday` | 1 |
 | 4 productos de natación Speedo y `/products/pelotas-joola-match-3-estrellas` | Disponibles, sin colección enlazada |
 
-**Vacías, con 0 productos.** No se enlazan; F-005 decide si se ocultan o se redirigen:
+**Vacías, con 0 productos.** No se enlazan. Su destino está decidido en F-007 (`changes/_sitio-colecciones-vacias.md`):
 
 - `blog`, `clubs`, `cordajes-tenis-wilson`, `pelotas-de-padel-adidas`, `raquetas-de-tenis-prince`, `ropa-de-tenis-ninos`
 - `mochilas-y-bolsas-de-tenis-dunlop`, `mochilas-y-bolsas-de-tenis-solinco`, `mochilas-y-bolsas-de-tenis-volkl`

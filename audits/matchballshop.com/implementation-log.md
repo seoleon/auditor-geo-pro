@@ -22,7 +22,7 @@ No hay acceso al tema ni al admin de Shopify, así que cada cambio está escrito
 | F-005 | Todo el sitio | done | `_tema-02-marca-y-titulos.md` | Nombre de la tienda, nombre del blog y 50 títulos SEO. |
 | F-008 | Todo el sitio | done | `_tema-03`, `_tema-04`, `_tema-05` | Fecha visible «Actualizado» y `dateModified` desde un metafield de fecha. |
 | F-006 | Productos y colecciones | done | `_tema-03`, `_tema-04` | BreadcrumbList en JSON-LD. |
-| F-007 | 10 colecciones vacías | needs approval | `_sitio-rastreo-y-catalogo.md` | Causa encontrada en zapatillas de squash (falta la etiqueta). Pelotas, cordajes, frontenis y beach tennis no tienen productos online. Propuesta de `noindex` automático. |
+| F-007 | 59 colecciones vacías en todo el sitio (10 en el alcance) | approved, pending apply | `_sitio-colecciones-vacias.md` | Aprobado el 17-12-2026: 28 de consumibles se quedan con `noindex` hasta tener stock; 34 se retiran con 301 (frontenis, beach tennis, marcas sin stock, Black Friday); 1 se arregla con una etiqueta. 40 enlaces fuera del menú. |
 | F-011 | 18 colecciones con productos | done | `_tema-03-colecciones.md` | CollectionPage + ItemList + speakable. |
 | F-009 | 12 fichas auditadas | done | `_tema-04-fichas-producto.md` + `products-*.md` | Resumen, datos clave y 3 preguntas del producto por ficha, con FAQPage. El resto del catálogo (~615 fichas) sigue pendiente. |
 | F-015 | palas-de-padel, raquetas-de-tenis-2, zapatillas de tenis y de pádel | done | `collections-*.md` | Tablas hechas con los datos de las fichas disponibles el 17-12-2026. Se desfasarán con el stock: ver nota en `_tema-03`. |
