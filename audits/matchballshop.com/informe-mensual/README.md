@@ -9,6 +9,7 @@ Panel: https://claude.ai/artifact/CZ63dajYSk1CXUrRTVznHp (privado hasta que se c
 - `dominios.csv`: 42 de los 385 dominios de la vista de citaciones, con respuestas por modelo. La columna `tipo` es nuestra clasificación; «Competidor» es la de LLM Pulse.
 - `hosts.csv`: 16 de los 403 hosts de la vista por host (señales locales, prensa de Barcelona, reseñas, competencia). `grupo` y `lectura` son nuestros. La vista por web suma subdominios y la vista por host no: decathlon.es da 70 respuestas por web y 66 por host.
 - `paginas.csv`: 53 páginas de la vista por página: las de MatchBall, las que la nombran, directorios con ficha sin enlace, listas de Barcelona sin MatchBall, competencia local, encordado y comparativas. `grupo` y `lectura` son nuestros. LLM Pulse cuenta como mención de MatchBall las páginas de Trustpilot y Scamadviser sobre matchball.store.
+- `explorador.csv`, `canales.csv` y `conjuntas.csv`: Mentions Explorer de LLM Pulse (18-12-2026). Cabecera (18 de 186 respuestas, 19 de 932 páginas, 2 de 11 páginas de comunidad), proporción de menciones por canal con las estrellas de «lidera el canal», y marcas nombradas junto a MatchBall. Su share of voice (5,5 %) no coincide con el del resumen de visibilidad (2 %): cuentan con filtros distintos.
 - `llmpulse-sentimiento-2026-12-18.pdf` y `llmpulse-visibilidad-2026-12-18.pdf`: los informes originales de LLM Pulse.
 
 Notas sobre los datos:
