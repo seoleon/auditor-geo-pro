@@ -1,0 +1,43 @@
+dominio,tipo,tasa,urls,respuestas,chatgpt,ai_overviews,ai_mode,perplexity,gemini,brand_builder
+decathlon.es,Competidor,38,96,70,26,5,6,19,14,No
+tennis-point.es,Competidor,23,36,43,13,7,6,5,12,No
+m1tennis.com,Tienda no monitorizada,21,22,39,1,0,5,21,12,No
+tennispro.es,Competidor,16,26,30,14,1,4,8,3,No
+tenniswarehouse-europe.com,Competidor,14,34,26,7,6,7,1,5,No
+nih.gov,Académico o salud,12,41,23,23,0,0,0,0,No
+itfcoachingreview.com,Académico o salud,11,8,21,21,0,0,0,0,No
+openalex.org,Académico o salud,11,17,21,21,0,0,0,0,No
+researchgate.net,Académico o salud,11,21,21,21,0,0,0,0,Sí
+topgamesports.com,Tienda no monitorizada,10,6,19,6,4,4,0,5,
+rfet.es,Federación,10,3,18,18,0,0,0,0,No
+ipontennis.com,Competidor,9,15,16,9,0,0,6,1,No
+matchballshop.com,MatchBall,9,17,16,6,4,1,1,4,
+protennis.es,Competidor,8,10,14,3,0,0,10,1,No
+m1padel.com,Tienda no monitorizada,8,6,14,0,0,2,11,1,No
+tienrank.com,Directorio o ranking,7,5,13,5,0,0,8,0,No
+elcorteingles.es,Tienda no monitorizada,7,12,13,3,0,3,4,3,No
+idealo.es,Comparador,7,13,13,1,0,1,8,3,No
+cylex.es,Directorio o ranking,7,10,13,7,0,0,4,2,Sí
+elespanol.com,Medio,6,4,11,2,0,0,8,1,Sí
+padelnuestro.com,Competidor,6,6,11,1,2,4,0,4,No
+salir.com,Directorio o ranking,5,5,10,1,0,0,8,1,Sí
+toyoutome.barcelona,Directorio o ranking,4,3,7,2,0,0,5,0,No
+abc.es,Medio,4,2,7,2,0,0,5,0,Sí
+padelstar.es,Comparador,4,7,7,3,1,1,2,0,Sí
+escuelatenisbarcelona.com,Club o escuela,3,2,6,3,1,1,0,1,No
+timeout.es,Medio,3,8,6,3,0,0,1,2,Sí
+trustpilot.com,Reseñas,3,8,6,1,0,2,3,0,No
+tustiendas.es,Directorio o ranking,3,3,5,3,0,0,2,0,No
+trustedshops.es,Reseñas,3,3,5,1,0,0,2,2,No
+reddit.com,Foro,3,6,5,0,0,1,2,2,No
+botiguesdecatalunya.cat,Directorio o ranking,2,2,3,1,0,0,2,0,Sí
+rankingnegocios.es,Directorio o ranking,2,1,3,0,0,0,2,1,Sí
+bcntria.cat,Directorio o ranking,2,2,3,2,0,0,1,0,No
+industriadeltenis.com,Medio,2,2,3,2,0,0,1,0,Sí
+paginasamarillas.es,Directorio o ranking,2,2,3,3,0,0,0,0,No
+scamadviser.com,Reseñas,1,1,2,0,0,1,0,1,No
+matchballsports.es,Posible confusión de marca,1,1,2,0,1,1,0,0,No
+facebook.com,Red social,1,2,2,0,1,1,0,0,No
+matchball.store,Posible confusión de marca,1,1,1,1,0,0,0,0,No
+yelp.com,Reseñas,1,1,1,0,0,1,0,0,No
+busqueda-local.es,Directorio o ranking,1,1,1,1,0,0,0,0,Sí

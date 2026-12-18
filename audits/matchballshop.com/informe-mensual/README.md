@@ -4,9 +4,14 @@ Panel: https://claude.ai/artifact/CZ63dajYSk1CXUrRTVznHp (privado hasta que se c
 
 - `recomendaciones.csv`: las 17 recomendaciones activas de LLM Pulse del 18-12-2026, sacadas de sus capturas y del PDF de sentimiento. La columna `estado_plan` las cruza con los archivos de la auditoría.
 - `indicadores.csv`: señales de LLM Pulse y medidas del rastreo y de la auditoría, con su objetivo.
-- `llmpulse-sentimiento-2026-12-18.pdf`: el informe original de LLM Pulse.
+- `sov.csv`: share of voice de MatchBall y de los 7 primeros competidores (resumen de visibilidad).
+- `prompts.csv`: las 5 preguntas del resumen con respuestas, menciones y tasa. La columna `lectura` es nuestra.
+- `dominios.csv`: 42 de los 385 dominios de la vista de citaciones, con respuestas por modelo. La columna `tipo` es nuestra clasificación; «Competidor» es la de LLM Pulse.
+- `llmpulse-sentimiento-2026-12-18.pdf` y `llmpulse-visibilidad-2026-12-18.pdf`: los informes originales de LLM Pulse.
 
 Notas sobre los datos:
 - Algunas tarjetas de LLM Pulse salen cortadas en las capturas («MatchBall tiene un 0% de...»). Esas cifras no se han usado.
 - La tarjeta de tienrank.com da 13 citas pero su desglose suma 15 (6 de ChatGPT y 9 de Perplexity). En el informe solo se usa «citada 1 vez», que es lo que muestra la etiqueta.
+- El resumen de visibilidad y la vista de citaciones no cuentan lo mismo: 7 frente a 16 respuestas que citan matchballshop.com, y 48 frente a 70 para decathlon.es. El resumen aplica sus filtros. Las cifras por web salen de la vista de citaciones.
+- Aunque el filtro dice «últimos 90 días», solo hay datos de la semana del 14 de diciembre.
 - Cada mes se añade una toma nueva de LLM Pulse y un rastreo nuevo para comparar con estas cifras.

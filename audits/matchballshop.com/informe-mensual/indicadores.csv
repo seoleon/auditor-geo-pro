@@ -8,3 +8,11 @@ menu_vacias,Sitio,Enlaces del menú a colecciones vacías,40,0,enlaces,Screaming
 sin_meta,Sitio,Fichas sin meta description,321,0,fichas,Screaming Frog 17-12-2026
 sin_alt,Sitio,Imágenes de producto sin texto alternativo,1296,0,imágenes,Screaming Frog 17-12-2026
 huerfanas,Sitio,URLs del sitemap sin enlaces internos,35,0,URLs,Screaming Frog 17-12-2026
+sov,IA,Share of voice de MatchBall,2,,%,LLM Pulse resumen de visibilidad 18-12-2026
+sov_lider,IA,Share of voice de Decathlon (líder),27.4,,%,LLM Pulse resumen de visibilidad 18-12-2026
+menciones,IA,Menciones de MatchBall en respuestas de IA,5,,menciones,LLM Pulse resumen de visibilidad 18-12-2026
+tasa_mencion,IA,Tasa de mención de MatchBall,3.5,,%,LLM Pulse resumen de visibilidad 18-12-2026
+resp_citan_resumen,IA,Respuestas que citan matchballshop.com (vista resumen),7,,respuestas,LLM Pulse resumen de visibilidad 18-12-2026
+citaciones_totales,IA,Citaciones totales en las respuestas,1870,,citaciones,LLM Pulse citaciones 18-12-2026
+dominios_unicos,IA,Dominios distintos citados,385,,dominios,LLM Pulse citaciones 18-12-2026
+cuota_citas,IA,Cuota de MatchBall en las citaciones,1.9,,%,LLM Pulse citaciones 18-12-2026
