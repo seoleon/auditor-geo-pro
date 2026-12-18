@@ -1,0 +1,17 @@
+host,grupo,tasa,urls,respuestas,chatgpt,ai_overviews,ai_mode,perplexity,gemini,lectura
+Google (entidad),Local,10,69,19,0,11,8,0,0,"Lo citan AI Overviews y AI Mode. LLM Pulse no dice qué es; probablemente fichas de Google Maps. Revisar la ficha de la tienda."
+maps.apple.com,Local,1,1,1,0,0,0,1,0,Apple Maps sale como fuente: revisar que la tienda esté dada de alta.
+streetviewpixels-pa.googleapis.com,Local,1,1,1,0,1,0,0,0,Imagen de Street View de un negocio: otra señal local.
+cronicaglobal.elespanol.com,Prensa de Barcelona,3,1,5,0,0,0,5,0,Diario de Barcelona citado 5 veces por Perplexity. Objetivo de prensa local.
+metropoliabierta.elespanol.com,Prensa de Barcelona,1,1,1,0,0,0,0,1,Diario local de Barcelona del mismo grupo.
+saladeprensa.decathlon.es,Competencia,2,5,4,4,0,0,0,0,ChatGPT cita la sala de prensa de Decathlon: las notas de prensa propias también son fuente.
+support.decathlon.es,Competencia,1,1,2,0,1,0,0,1,Ayuda y condiciones de Decathlon: las políticas claras también se citan.
+places.leadset.ai,Directorio,2,4,3,3,0,0,0,0,Directorio de negocios locales citado por ChatGPT.
+empresite.eleconomista.es,Directorio,1,1,1,1,0,0,0,0,Ficha mercantil de empresa: depende de los datos legales.
+m.yelp.com,Directorio,1,1,1,0,0,1,0,0,Ficha de Yelp.
+trustpilot.com,Reseñas,2,4,4,1,0,2,1,0,"Tres versiones de Trustpilot en total; comprobar que ninguna mezcle MatchBall con matchball.store."
+es.trustpilot.com,Reseñas,2,3,3,0,0,0,3,0,Trustpilot en español.
+uk.trustpilot.com,Reseñas,1,1,1,0,0,0,1,0,Trustpilot del Reino Unido.
+matchballshop.com,MatchBall,9,17,16,6,4,1,1,4,La web de la tienda.
+matchballsports.es,Posible confusión de marca,1,1,2,0,1,1,0,0,Comprobar de quién es.
+matchball.store,Posible confusión de marca,1,1,1,1,0,0,0,0,Comprobar de quién es.

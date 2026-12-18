@@ -7,6 +7,7 @@ Panel: https://claude.ai/artifact/CZ63dajYSk1CXUrRTVznHp (privado hasta que se c
 - `sov.csv`: share of voice de MatchBall y de los 7 primeros competidores (resumen de visibilidad).
 - `prompts.csv`: las 5 preguntas del resumen con respuestas, menciones y tasa. La columna `lectura` es nuestra.
 - `dominios.csv`: 42 de los 385 dominios de la vista de citaciones, con respuestas por modelo. La columna `tipo` es nuestra clasificación; «Competidor» es la de LLM Pulse.
+- `hosts.csv`: 16 de los 403 hosts de la vista por host (señales locales, prensa de Barcelona, reseñas, competencia). `grupo` y `lectura` son nuestros. La vista por web suma subdominios y la vista por host no: decathlon.es da 70 respuestas por web y 66 por host.
 - `llmpulse-sentimiento-2026-12-18.pdf` y `llmpulse-visibilidad-2026-12-18.pdf`: los informes originales de LLM Pulse.
 
 Notas sobre los datos:
