@@ -1,0 +1,10 @@
+clave,bloque,indicador,hoy,objetivo,unidad,fuente
+vis_bcn,IA,Visibilidad en «mejores tiendas de tenis de Barcelona»,20,,%,LLM Pulse 18-12-2026
+tp_resenas,IA,Reseñas en el perfil de Trustpilot de matchball.store,4,,reseñas,LLM Pulse 18-12-2026
+audit_media,Sitio,Puntuación media de las 50 páginas auditadas (0-100),27.7,80,puntos,citation-audit.md 17-12-2026
+audit_prevista,Sitio,Puntuación media prevista con los cambios preparados,50.5,80,puntos,implementation-log.md 17-12-2026
+e404,Sitio,Enlaces internos que dan 404,914,0,enlaces,Screaming Frog 17-12-2026
+menu_vacias,Sitio,Enlaces del menú a colecciones vacías,40,0,enlaces,Screaming Frog 17-12-2026
+sin_meta,Sitio,Fichas sin meta description,321,0,fichas,Screaming Frog 17-12-2026
+sin_alt,Sitio,Imágenes de producto sin texto alternativo,1296,0,imágenes,Screaming Frog 17-12-2026
+huerfanas,Sitio,URLs del sitemap sin enlaces internos,35,0,URLs,Screaming Frog 17-12-2026

@@ -1,0 +1,18 @@
+id,prioridad,categoria,tipo,esfuerzo,accion,dominio,dr,trafico,citado_veces,competidores,precio_desde,menciones_negativas,fuentes_citadas,estado_plan,donde
+r01,Alta,Contenido propio,Optimización,Bajo,Ampliar la ficha de la Babolat Evo Aero Gen2,,,,,,,,,Parcial,changes/metafields-productos.csv (resumen y datos clave)
+r02,Alta,Contenido propio,Creación de contenido,Medio,Publicar una guía para elegir pala de pádel,,,,,,,,,Preparado,fanout-pages/como-elegir-pala-de-padel.md (G1); usar esa URL y no crear /pages/asesoramiento-palas-padel
+r03,Alta,Contenido propio,Creación de contenido,Medio,Publicar una guía de raquetas de competición infantil,,,,,,,,,Parcial,changes/collections-raquetas-de-tenis-junior.md (F-024): tallas por estatura; falta el enfoque de competición
+r04,Alta,Contenido propio,Construcción de autoridad,Medio,Documentar la experiencia del taller de encordado,,,,,,,,,Parcial,changes/pages-servicios.md (F-027) y guía G6; faltan precios y firma del encordador
+r05,Media,Contenido propio,Optimización,Bajo,Reforzar la portada para compradores de Barcelona,,,,,,,,,Preparado,changes/home.md (F-001)
+r06,Media,Contenido propio,Construcción de autoridad,Medio,Añadir casos verificables de clubes catalanes,,,,,,,,,Parcial,changes/pages-clubs.md; faltan casos aprobados por los clubes
+r07,Media,Redes sociales y UGC,Contenido para Instagram,Bajo,Publicar un Reel sobre compras de raquetas,,,,,,,,,Nuevo,
+r08,Alta,PR y citaciones,Construcción de menciones,Medio,Entrar en la comparativa de tiendas de tustiendas.es,tustiendas.es,3,,3,Decathlon,,,,Nuevo,
+r09,Alta,PR y citaciones,Construcción de menciones,Medio,Pedir ficha en la guía local de pádel de bcntria.cat,bcntria.cat,,,1,"Decathlon, Pádel Nuestro",,,,Nuevo,
+r10,Alta,PR y citaciones,Construcción de citaciones,Medio,Conseguir una ficha independiente en TienRank,tienrank.com,22,,1,"ProTennis, Tennis-Point",,,,Nuevo,
+r11,Alta,PR y citaciones,Construcción de menciones,Alto,Proponer opción de compra en la comparativa de PadelStar,padelstar.es,59,6100,1,PadelPROShop,204,,,Nuevo,
+r12,Media,PR y citaciones,Construcción de citaciones,Medio,Pedir una evaluación local en RankingNegocios,rankingnegocios.es,3,11724,3,,502,,,Nuevo,
+r13,Media,PR y citaciones,Construcción de citaciones,Alto,Ofrecer datos sobre equipamiento para clubes,industriadeltenis.com,34,841,3,,213,,,Nuevo,
+r14,Alta,Sentimiento y reputación,Corrección de narrativa,Medio,Comparar ventajas frente a Tennis-Point con pruebas fechadas,,,,,,,1,facebook.com,Parcial,changes/pages-servicios.md y changes/pages-clubs.md; faltan precios y condiciones
+r15,Media,Sentimiento y reputación,Recuperación de sentimiento,Bajo,Documentar los servicios reales para jugadores,,,,,,,1,matchballsports.es,Parcial,changes/pages-servicios.md (F-027); faltan precios
+r16,Media,Sentimiento y reputación,Recuperación de sentimiento,Medio,Aclarar la identidad y la seguridad de compra,,,,,,,1,"trustpilot.com, scamadviser.com",Nuevo,Datos legales pendientes en changes/_tema-06-pie-menu-y-enlaces.md (cambio 1)
+r17,Media,Sentimiento y reputación,Recuperación de sentimiento,Medio,Verificar las reseñas atribuidas a MatchBall,,,,,,,1,trustpilot.com,Nuevo,
