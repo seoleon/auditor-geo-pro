@@ -14,3 +14,11 @@ redes_conectadas,1,Fuentes conectadas de 10,Redes y comunidades
 aio_total,40,Prompts monitorizados,Resultados de AI Overview
 aio_con,27,Prompts que muestran AI Overview,Resultados de AI Overview
 aio_tasa,67.5,Prompts que muestran AI Overview (%),Resultados de AI Overview
+loc_negocios,74,Negocios locales que nombra ChatGPT,Negocios locales
+loc_apariciones,102,Apariciones de negocios locales,Negocios locales
+loc_respuestas,24,Respuestas de ChatGPT con negocios locales,Negocios locales
+loc_mb_apariciones,9,Apariciones de la tienda de MatchBall,Negocios locales
+loc_mb_posicion,2.4,Posición media de la tienda de MatchBall,Negocios locales
+loc_mb_valoracion,4.5,Valoración de la ficha de MatchBall,Negocios locales
+loc_mb_resenas,214,Reseñas de la ficha de MatchBall,Negocios locales
+loc_perfil_google,0,Puntos del perfil de Google en LLM Pulse (de 5),Negocios locales
