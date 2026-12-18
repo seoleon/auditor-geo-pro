@@ -1,0 +1,19 @@
+id,auditoria,recomendacion,dato,estado,donde
+a01,Descubribilidad,Acortar el título,82 caracteres; objetivo 10-70,Preparado,"home.md: título nuevo de 67 caracteres (F-005, F-014)"
+a02,Descubribilidad,Acortar la meta descripción,166 caracteres; objetivo 50-160,Preparado,home.md: meta descripción de 154 caracteres
+a03,Contenido,Respuesta directa al principio,El primer párrafo útil está lejos del inicio,Preparado,home.md: H1 y caja #answer bajo el carrusel
+a04,Contenido,Añadir listas,0 listas en la portada,Preparado,home.md: 4 datos clave en lista bajo la respuesta
+a05,Schema,Completar Organization,Faltan description y contactPoint,Preparado,_tema-01-empresa-schema-y-pie.md
+a06,Schema,Completar WebSite,Falta description,Preparado,_tema-01-empresa-schema-y-pie.md (añadido el 18-12-2026)
+a07,Estructura,Migas de pan,No hay en la portada,Preparado,_tema-06 (miga visible en las fichas) y _tema-03 (BreadcrumbList en las colecciones); la portada no la necesita
+a08,Descubribilidad,Mejorar el texto alternativo,61 de 71 imágenes con alt (86 %),Parcial,alt-imagenes-productos.csv cubre las fichas; faltan las 10 imágenes de la portada
+a09,Descubribilidad,Añadir autor,No hay autor,Parcial,Las guías llevan autor [VERIFY: quién firma]; la portada no lo necesita
+a10,Descubribilidad,Añadir fecha de publicación,No hay datePublished,Parcial,La caja de respuesta lleva fecha visible; falta datePublished en el schema de las guías
+a11,Contenido,Citar fuentes,0 citas externas,Parcial,Las guías citan fuentes; la portada no
+a12,Contenido,Subir la proporción de texto,2.3 % de texto frente a HTML,Parcial,La caja de respuesta añade texto; el resto es peso del tema
+a13,Contenido,Añadir tablas de datos,0 tablas,Parcial,Las guías tienen tablas comparativas; la portada no
+a14,Estructura,Quitar nofollow de un enlace interno,1 enlace interno con nofollow,Nuevo,Localizar el enlace en el tema
+a15,Estructura,Texto en los enlaces vacíos,5 enlaces sin texto (iconos),Nuevo,Añadir aria-label a los enlaces de iconos del tema [VERIFY: cuáles son; LLM Pulse no los lista]
+a16,Estructura,Dimensiones de imagen,1 imagen sin width y height,Nuevo,Tema
+a17,Estructura,Reducir el DOM,2.982 elementos; objetivo 1.500 o menos,Nuevo,Tema: revisar secciones del carrusel y menús
+a18,Schema,Enlace sameAs a Wikidata,Organization no enlaza a Wikidata ni Wikipedia,No aplica por ahora,Solo si existe una entrada de la tienda; no crearla para esto

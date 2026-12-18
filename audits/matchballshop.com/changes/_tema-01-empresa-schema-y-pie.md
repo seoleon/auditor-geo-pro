@@ -106,6 +106,7 @@ En `layout/theme.liquid` (o en la sección donde el tema genere el JSON-LD de Or
   "@id": "https://www.matchballshop.com/#website",
   "name": "MatchBallShop",
   "url": "https://www.matchballshop.com",
+  "description": "Tienda online de tenis, pádel y squash de MatchBallShop, con tienda física en Barcelona desde 1997.",
   "publisher": {
     "@id": "https://www.matchballshop.com/#organization"
   },

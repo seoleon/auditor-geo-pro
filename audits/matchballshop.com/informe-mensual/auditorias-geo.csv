@@ -1,0 +1,24 @@
+clave,auditoria,apartado,puntuacion,peso
+est,Estructura,Total,78,
+est_nav,Estructura,Navegación,70,20
+est_anc,Estructura,Calidad del texto de anclaje,30,15
+est_rend,Estructura,Rendimiento de la página,87,20
+est_con,Estructura,Conectividad del sitio,100,15
+est_enl,Estructura,Enlazado interno,90,30
+desc,Descubribilidad,Total,55,
+desc_meta,Descubribilidad,Meta y descubribilidad,55,25
+desc_soc,Descubribilidad,Compartir en redes,100,20
+desc_ent,Descubribilidad,Entidad y autoridad,20,30
+desc_age,Descubribilidad,Accesibilidad para agentes,62,25
+cont,Contenido,Total,55,
+cont_cit,Contenido,Citabilidad,25,25
+cont_cal,Contenido,Calidad del contenido,35,20
+cont_est,Contenido,Estructura del contenido,70,20
+cont_enc,Contenido,Estructura de encabezados,90,20
+cont_sem,Contenido,HTML semántico,65,15
+sch,Schema,Total,84,
+sch_adv,Schema,Señales avanzadas,60,15
+sch_val,Schema,Validación,100,25
+sch_prop,Schema,Propiedades completas,50,20
+sch_json,Schema,Presencia de JSON-LD,100,20
+sch_tipos,Schema,Tipos críticos para GEO,100,20

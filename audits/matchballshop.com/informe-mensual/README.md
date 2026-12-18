@@ -20,6 +20,7 @@ Panel: https://claude.ai/artifact/CZ63dajYSk1CXUrRTVznHp (privado hasta que se c
 - `respuestas-locales.csv`: las 24 respuestas de ChatGPT con negocios locales (suman las 102 apariciones). La ubicación se ha leído del extracto de cada respuesta. Solo una pregunta nombra a MatchBall, así que al menos 8 de sus 9 apariciones locales vienen de preguntas sin marca, aunque la tasa de mención de ChatGPT sin marca sea 0 %. Hipótesis por comprobar: la ficha se llama «Match Ball», separado, y LLM Pulse puede no contarla como mención.
 - `shopping-comercios.csv`: los 17 comercios de ChatGPT Shopping (LLM Pulse, 18-12-2026) con productos, apariciones, precios y valoración. MatchBall no tiene ningún producto. Suman 39 productos: el 40.º sale sin comercio ni precio. Las cifras de cabecera están en `ia-resumen.csv`.
 - `shopping-productos.csv`: los 40 productos de ChatGPT Shopping con comercio, precio y valoración. `tipo` es nuestro. `en_matchball` cruza con los unos 300 productos de la tienda que hay en `changes/` (no es el catálogo entero): 2 coinciden (HEAD Speed MP UL 2026, Babolat Aero Junior 25) y 2 son casi iguales.
+- `auditorias-geo.csv` y `auditorias-geo-recomendaciones.csv`: las 4 auditorías GEO de LLM Pulse sobre la portada (nota y apartados) y sus 18 recomendaciones, cruzadas con los cambios ya preparados.
 - `llmpulse-sentimiento-2026-12-18.pdf` y `llmpulse-visibilidad-2026-12-18.pdf`: los informes originales de LLM Pulse.
 
 Notas sobre los datos:
