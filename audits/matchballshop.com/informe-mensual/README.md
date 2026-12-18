@@ -11,6 +11,10 @@ Panel: https://claude.ai/artifact/CZ63dajYSk1CXUrRTVznHp (privado hasta que se c
 - `paginas.csv`: 53 páginas de la vista por página: las de MatchBall, las que la nombran, directorios con ficha sin enlace, listas de Barcelona sin MatchBall, competencia local, encordado y comparativas. `grupo` y `lectura` son nuestros. LLM Pulse cuenta como mención de MatchBall las páginas de Trustpilot y Scamadviser sobre matchball.store.
 - `explorador.csv`, `canales.csv` y `conjuntas.csv`: Mentions Explorer de LLM Pulse (18-12-2026). Cabecera (18 de 186 respuestas, 19 de 932 páginas, 2 de 11 páginas de comunidad), proporción de menciones por canal con las estrellas de «lidera el canal», y marcas nombradas junto a MatchBall. Su share of voice (5,5 %) no coincide con el del resumen de visibilidad (2 %): cuentan con filtros distintos.
 - `sentimiento.csv` y `sentimiento-matchball.csv`: vista de sentimiento de LLM Pulse (18-12-2026). Por marca: menciones, positivas, % positivo, negativo y neutro, y neto. MatchBall: 17 respuestas clasificadas de 18, neto 70,59 y puesto 14 del ranking; su 11,8 % negativo es el más alto de las marcas medidas.
+- `modelos.csv`: tasa de mención por marca y modelo de IA, solo prompts sin marca (Análisis de modelos de IA). MatchBall: 18,2 % en AI Overviews, 3,3 % en Gemini y 0 % en ChatGPT, AI Mode y Perplexity; puesto 11.
+- `redes.csv`: citaciones por red social (Redes y comunidades). `lectura` es nuestra.
+- `ia-resumen.csv`: cifras sueltas de modelos, posiciones (Top 1 y Top 3 de MatchBall y Decathlon), redes y AI Overview.
+- `prompts-aio.csv`: los 40 prompts monitorizados y si Google muestra AI Overview (27 de 40).
 - `llmpulse-sentimiento-2026-12-18.pdf` y `llmpulse-visibilidad-2026-12-18.pdf`: los informes originales de LLM Pulse.
 
 Notas sobre los datos:
