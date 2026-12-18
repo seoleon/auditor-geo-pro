@@ -22,3 +22,10 @@ loc_mb_posicion,2.4,Posición media de la tienda de MatchBall,Negocios locales
 loc_mb_valoracion,4.5,Valoración de la ficha de MatchBall,Negocios locales
 loc_mb_resenas,214,Reseñas de la ficha de MatchBall,Negocios locales
 loc_perfil_google,0,Puntos del perfil de Google en LLM Pulse (de 5),Negocios locales
+shop_productos,40,Productos que recomienda ChatGPT Shopping,Shopping
+shop_comercios,17,Comercios que aparecen en ChatGPT Shopping,Shopping
+shop_respuestas,11,Respuestas con productos,Shopping
+shop_precio_medio,98.7,Precio medio de los productos recomendados (€),Shopping
+shop_valoracion,4.7,Valoración media de los productos recomendados,Shopping
+shop_tus_productos,0,Productos de MatchBall en ChatGPT Shopping,Shopping
+shop_50_250,35,Productos entre 50 y 250 € (de 40),Shopping
