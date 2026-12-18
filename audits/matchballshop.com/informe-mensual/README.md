@@ -15,6 +15,7 @@ Panel: https://claude.ai/artifact/CZ63dajYSk1CXUrRTVznHp (privado hasta que se c
 - `redes.csv`: citaciones por red social (Redes y comunidades). `lectura` es nuestra.
 - `ia-resumen.csv`: cifras sueltas de modelos, posiciones (Top 1 y Top 3 de MatchBall y Decathlon), redes y AI Overview.
 - `prompts-aio.csv`: los 40 prompts monitorizados y si Google muestra AI Overview (27 de 40).
+- `reputacion-ranking.csv`, `reputacion-categorias.csv` y `reputacion-atributos.csv`: vista de reputación de LLM Pulse (18-12-2026). AI Reputation Score (10 primeras), 7 categorías y 20 atributos de MatchBall y Decathlon, con el puesto de MatchBall entre 16 marcas. Leído de capturas reducidas; la media de los atributos coincide con la nota de cada categoría salvo redondeos de medio punto.
 - `llmpulse-sentimiento-2026-12-18.pdf` y `llmpulse-visibilidad-2026-12-18.pdf`: los informes originales de LLM Pulse.
 
 Notas sobre los datos:
