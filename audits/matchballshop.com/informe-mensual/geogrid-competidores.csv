@@ -1,0 +1,101 @@
+id,escaneo,busqueda,cuadricula,puesto,negocio,direccion,valoracion,resenas,posicion_media,mejor,peor,puntos_con_presencia,puntos_total
+tenis_9-1,tenis_9,tienda de tenis,"9×9 a 0,5 km",1,Match Ball - Tennis Pàdel Squash,"Carrer del Comte d'Urgell, 109, Eixample, 08011 Barcelona",4.5,214,2,1,4,81,81
+tenis_9-2,tenis_9,tienda de tenis,"9×9 a 0,5 km",2,M1 Pàdel Barcelona,"Carrer del Comte Borrell, 157, Eixample, 08015 Barcelona",4.6,243,3,1,8,81,81
+tenis_9-3,tenis_9,tienda de tenis,"9×9 a 0,5 km",3,Tennis-Point | Botiga de Pàdel Barcelona,"Pg. de Gràcia, 99, Eixample, 08008 Barcelona",4.7,2054,4,2,7,81,81
+tenis_9-4,tenis_9,tienda de tenis,"9×9 a 0,5 km",4,Ashi Running y Voleibol Barcelona,"Carrer de Muntaner, 126, Tienda, Eixample, 08036 Barcelona",4.0,369,5,1,11,81,81
+tenis_9-5,tenis_9,tienda de tenis,"9×9 a 0,5 km",5,M69 Barcelona,"Carrer de Muntaner, 69, Eixample, 08011 Barcelona",4.4,201,7,1,19,81,81
+tenis_9-6,tenis_9,tienda de tenis,"9×9 a 0,5 km",6,SPACE SNEAKERS YEEZY OFF WHITE JORDAN LIMITED,"Carrer de Muntaner, 59, Eixample, 08011 Barcelona",4.2,118,9,2,19,80,81
+tenis_9-7,tenis_9,tienda de tenis,"9×9 a 0,5 km",7,Top Game Sports,"Carrer d'Aragó, 534, Eixample, 08013 Barcelona",4.9,129,11,8,20,79,81
+tenis_9-8,tenis_9,tienda de tenis,"9×9 a 0,5 km",8,Esports Ricard Tarré,"Via Augusta, 103 cantanoda, Carrer de Sant Eusebi, 08006 Barcel…",4.3,169,11,6,17,78,81
+tenis_9-9,tenis_9,tienda de tenis,"9×9 a 0,5 km",9,Miraqueta.com,"Rda. Gral. Mitre, 150, Sarrià-Sant Gervasi, 08006 Barcelona",4.8,534,8,4,15,77,81
+tenis_9-10,tenis_9,tienda de tenis,"9×9 a 0,5 km",10,Sasco Esports,"Carrer del Doctor Ferran, 4, Les Corts, 08034 Barcelona",4.6,118,12,5,20,77,81
+tenis_9-11,tenis_9,tienda de tenis,"9×9 a 0,5 km",11,IGLUSHOP-Tienda de Esquí y Montaña Barcelona,"Carrer d'Aribau, 35, Eixample, 08011 Barcelona",4.5,313,12,1,20,76,81
+tenis_9-12,tenis_9,tienda de tenis,"9×9 a 0,5 km",12,i-Run Barcelona,"Travessera de Gràcia, 64, Sarrià-Sant Gervasi, 08006 Barcelona",4.9,1254,13,6,20,74,81
+tenis_9-13,tenis_9,tienda de tenis,"9×9 a 0,5 km",13,Decathlon Gràcia,"Carrer Gran de Gràcia, 54, Gràcia, 08012 Barcelona",4.2,5621,18,12,20,54,81
+tenis_9-14,tenis_9,tienda de tenis,"9×9 a 0,5 km",14,Decathlon,"Carrer de la Canuda, 20, Ciutat Vella, 08002 Barcelona",4.3,22267,19,16,20,54,81
+tenis_9-15,tenis_9,tienda de tenis,"9×9 a 0,5 km",15,NEXT LEVEL BCN – Men’s Fashion Eixample,"Carrer de Casanova, 56, Eixample, 08011 Barcelona",5.0,92,14,2,20,52,81
+tenis_9-16,tenis_9,tienda de tenis,"9×9 a 0,5 km",16,Nike Barcelona PDG,"Eixample, 08007 Barcelona",3.8,4365,17,9,20,51,81
+tenis_9-17,tenis_9,tienda de tenis,"9×9 a 0,5 km",17,Tienda de Balonmano en Barcelona | Handbolaunpas,"Carrer de Floridablanca, 65, Eixample, 08015 Barcelona",4.8,346,14,2,20,48,81
+tenis_9-18,tenis_9,tienda de tenis,"9×9 a 0,5 km",18,ASICS Flagship Store,"Av. Diagonal, 543, Les Corts, 08029 Barcelona",4.2,818,17,8,20,48,81
+tenis_9-19,tenis_9,tienda de tenis,"9×9 a 0,5 km",19,24Segons Basket,"Carrer de Viladomat, 3, Eixample, 08015 Barcelona",4.4,2945,17,5,20,44,81
+tenis_9-20,tenis_9,tienda de tenis,"9×9 a 0,5 km",20,Padelmania Barcelona,"Carrer dels Vergós, 58, Sarrià-Sant Gervasi, 08017 Barcelona",4.6,144,18,12,20,41,81
+padel_9-1,padel_9,tienda de pádel,"9×9 a 0,5 km",1,M1 Pàdel Barcelona,"Carrer del Comte Borrell, 157, Eixample, 08015 Barcelona",4.6,243,1,1,2,81,81
+padel_9-2,padel_9,tienda de pádel,"9×9 a 0,5 km",2,Match Ball - Tennis Pàdel Squash,"Carrer del Comte d'Urgell, 109, Eixample, 08011 Barcelona",4.5,214,2,1,3,81,81
+padel_9-3,padel_9,tienda de pádel,"9×9 a 0,5 km",3,Tennis-Point | Botiga de Pàdel Barcelona,"Pg. de Gràcia, 99, Eixample, 08008 Barcelona",4.7,2054,3,1,4,81,81
+padel_9-4,padel_9,tienda de pádel,"9×9 a 0,5 km",4,Pàdel Nuestro Barcelona,"Carrer del Rosselló, 257, Eixample, 08008 Barcelona",4.1,54,5,4,7,81,81
+padel_9-5,padel_9,tienda de pádel,"9×9 a 0,5 km",5,Padel´s Barcelona,"Carrer del Moianès, 70, Sants-Montjuïc, 08014 Barcelona",4.8,268,5,3,6,81,81
+padel_9-6,padel_9,tienda de pádel,"9×9 a 0,5 km",6,Miraqueta.com,"Rda. Gral. Mitre, 150, Sarrià-Sant Gervasi, 08006 Barcelona",4.8,534,6,5,7,81,81
+padel_9-7,padel_9,tienda de pádel,"9×9 a 0,5 km",7,Padelmania Barcelona,"Carrer dels Vergós, 58, Sarrià-Sant Gervasi, 08017 Barcelona",4.6,144,8,7,11,81,81
+padel_9-8,padel_9,tienda de pádel,"9×9 a 0,5 km",8,Outlet Padel Club,"Carrer de, Carrer de Melcior de Palau, 37-39, Local 1, Sants-Montj…",4.5,83,8,5,12,81,81
+padel_9-9,padel_9,tienda de pádel,"9×9 a 0,5 km",9,Esports Ricard Tarré,"Via Augusta, 103 cantanoda, Carrer de Sant Eusebi, 08006 Barcel…",4.3,169,9,7,13,81,81
+padel_9-10,padel_9,tienda de pádel,"9×9 a 0,5 km",10,Sasco Esports,"Carrer del Doctor Ferran, 4, Les Corts, 08034 Barcelona",4.6,118,11,8,15,81,81
+padel_9-11,padel_9,tienda de pádel,"9×9 a 0,5 km",11,Decathlon,"Carrer de la Canuda, 20, Ciutat Vella, 08002 Barcelona",4.3,22267,11,7,15,81,81
+padel_9-12,padel_9,tienda de pádel,"9×9 a 0,5 km",12,Top Game Sports,"Carrer d'Aragó, 534, Eixample, 08013 Barcelona",4.9,129,12,9,14,81,81
+padel_9-13,padel_9,tienda de pádel,"9×9 a 0,5 km",13,Todo Padel Hospitalet | Tienda pádel,"Av. del Carrilet, 198, 08901 L'Hospitalet de Llobregat, Barcelona",4.8,260,13,10,16,81,81
+padel_9-14,padel_9,tienda de pádel,"9×9 a 0,5 km",14,Decathlon Gràcia,"Carrer Gran de Gràcia, 54, Gràcia, 08012 Barcelona",4.2,5621,15,10,18,81,81
+padel_9-15,padel_9,tienda de pádel,"9×9 a 0,5 km",15,Todo Pádel Esplugues,"Av. de la Ciutat de l'Hospitalet, 109, Loc 3, 08950 Esplugues de Ll…",4.8,612,15,10,17,81,81
+padel_9-16,padel_9,tienda de pádel,"9×9 a 0,5 km",16,adidas Brand Center Barcelona,"Pg. de Gràcia, 2-4, Eixample, 08007 Barcelona",4.2,3247,15,10,19,81,81
+padel_9-17,padel_9,tienda de pádel,"9×9 a 0,5 km",17,Decathlon de l'illa Diagonal,"Av. Diagonal, 577, Les Corts, 08029 Barcelona",4.6,25786,18,15,20,81,81
+padel_9-18,padel_9,tienda de pádel,"9×9 a 0,5 km",18,Barça Official Store | Ronda Universitat,"Ronda de la Univ., 37, Eixample, 08007 Barcelona",4.0,790,17,7,20,80,81
+padel_9-19,padel_9,tienda de pádel,"9×9 a 0,5 km",19,PÀDEL NUESTRO - PLUS PÀDEL HOSPITALET,"Av. del Carrilet, 219, 08907 L'Hospitalet de Llobregat, Barcelona",5.0,14,18,16,19,79,81
+padel_9-20,padel_9,tienda de pádel,"9×9 a 0,5 km",20,GRAVAPADEL,"Pg. del Taulat, 258, Sant Martí, 08019 Barcelona",4.7,3,20,15,20,55,81
+encordar_9-1,encordar_9,encordar raqueta,"9×9 a 0,5 km",1,Match Ball - Tennis Pàdel Squash,"Carrer del Comte d'Urgell, 109, Eixample, 08011 Barcelona",4.5,214,1,1,1,81,81
+encordar_9-2,encordar_9,encordar raqueta,"9×9 a 0,5 km",2,Tennis-Point | Botiga de Pàdel Barcelona,"Pg. de Gràcia, 99, Eixample, 08008 Barcelona",4.7,2054,2,2,2,81,81
+encordar_9-3,encordar_9,encordar raqueta,"9×9 a 0,5 km",3,Miraqueta.com,"Rda. Gral. Mitre, 150, Sarrià-Sant Gervasi, 08006 Barcelona",4.8,534,3,3,3,81,81
+encordar_9-4,encordar_9,encordar raqueta,"9×9 a 0,5 km",4,Sasco Esports,"Carrer del Doctor Ferran, 4, Les Corts, 08034 Barcelona",4.6,118,4,4,4,81,81
+encordar_9-5,encordar_9,encordar raqueta,"9×9 a 0,5 km",5,Esports Ricard Tarré,"Via Augusta, 103 cantanoda, Carrer de Sant Eusebi, 08006 Barcel…",4.3,169,6,5,7,81,81
+encordar_9-6,encordar_9,encordar raqueta,"9×9 a 0,5 km",6,Top Game Sports,"Carrer d'Aragó, 534, Eixample, 08013 Barcelona",4.9,129,6,5,9,81,81
+encordar_9-7,encordar_9,encordar raqueta,"9×9 a 0,5 km",7,Barcelona Tennis Lab,"Carrer dels Doctors Trias i Pujol, 7, Les Corts, 08034 Barcelona",4.9,110,7,5,9,81,81
+encordar_9-8,encordar_9,encordar raqueta,"9×9 a 0,5 km",8,Decathlon Gràcia,"Carrer Gran de Gràcia, 54, Gràcia, 08012 Barcelona",4.2,5621,9,8,11,81,81
+encordar_9-9,encordar_9,encordar raqueta,"9×9 a 0,5 km",9,Decathlon de l'illa Diagonal,"Av. Diagonal, 577, Les Corts, 08029 Barcelona",4.6,25786,10,6,11,81,81
+encordar_9-10,encordar_9,encordar raqueta,"9×9 a 0,5 km",10,Wala Barcelona,"Pg. de la Zona Franca, 191, 205, Sants-Montjuïc, 08038 Barcelona",3.7,1753,10,8,11,81,81
+encordar_9-11,encordar_9,encordar raqueta,"9×9 a 0,5 km",11,Proshop Yamid – Botiga de pàdel,"Carrer de la Verge de Montserrat, S/N, 08940 Cornellà de Llobreg…",5.0,23,12,12,15,81,81
+encordar_9-12,encordar_9,encordar raqueta,"9×9 a 0,5 km",12,Decathlon Diagonal Mar,"Av. Diagonal, 3, Sant Martí, 08019 Barcelona",4.6,18893,14,13,14,81,81
+encordar_9-13,encordar_9,encordar raqueta,"9×9 a 0,5 km",13,DECATHLON Finestrelles (Barcelona - Esplugues de Llobregat),"Carrer de Laureà Miró, 38, 08950 Esplugues de Llobregat, Barcel…",4.2,5225,15,14,16,81,81
+encordar_9-14,encordar_9,encordar raqueta,"9×9 a 0,5 km",14,Decathlon,"Carrer de la Canuda, 20, Ciutat Vella, 08002 Barcelona",4.3,22267,17,12,18,81,81
+encordar_9-15,encordar_9,encordar raqueta,"9×9 a 0,5 km",15,Main-Draw Tennis Pro Room,"Carrer Elies Rogent, 2, local 20, 08172 Sant Cugat del Vallès, Barc…",4.8,56,16,15,20,80,81
+encordar_9-16,encordar_9,encordar raqueta,"9×9 a 0,5 km",16,MAXPEED S.L.,"Ctra. de Sant Climent, 75, bajos, 08840 Viladecans, Barcelona",4.9,11,18,17,18,77,81
+encordar_9-17,encordar_9,encordar raqueta,"9×9 a 0,5 km",17,Club Tenis Natació Sant Cugat,"Camí del Crist Treballador, s/n, 08173 Barcelona",4.4,363,19,19,20,77,81
+encordar_9-18,encordar_9,encordar raqueta,"9×9 a 0,5 km",18,Decathlon Badalona,"Carrer de Luxemburg, s/n, 08917 Badalona, Barcelona",4.5,10919,20,19,20,76,81
+encordar_9-19,encordar_9,encordar raqueta,"9×9 a 0,5 km",19,Decathlon Sant Boi de Llobregat,"Carrer de la Riera Roja, 33-35, 08830 Sant Boi de Llobregat, Barc…",4.4,21091,21,17,20,5,81
+encordar_9-20,encordar_9,encordar raqueta,"9×9 a 0,5 km",20,"Encordados y más (SOLO A DOMICILIO) Raquetas de tenis, front…","Av. de Filipinas, 48, Chamberí, 28003 Madrid",5.0,407,21,17,20,4,81
+botiga_9-1,botiga_9,botiga de tennis,"9×9 a 0,5 km",1,Match Ball - Tennis Pàdel Squash,"Carrer del Comte d'Urgell, 109, Eixample, 08011 Barcelona",4.5,214,1,1,2,81,81
+botiga_9-2,botiga_9,botiga de tennis,"9×9 a 0,5 km",2,M1 Pàdel Barcelona,"Carrer del Comte Borrell, 157, Eixample, 08015 Barcelona",4.6,243,2,1,6,81,81
+botiga_9-3,botiga_9,botiga de tennis,"9×9 a 0,5 km",3,Tennis-Point | Botiga de Pàdel Barcelona,"Pg. de Gràcia, 99, Eixample, 08008 Barcelona",4.7,2054,3,1,3,81,81
+botiga_9-4,botiga_9,botiga de tennis,"9×9 a 0,5 km",4,Ashi Running y Voleibol Barcelona,"Carrer de Muntaner, 126, Tienda, Eixample, 08036 Barcelona",4.0,369,6,3,15,81,81
+botiga_9-5,botiga_9,botiga de tennis,"9×9 a 0,5 km",5,Miraqueta.com,"Rda. Gral. Mitre, 150, Sarrià-Sant Gervasi, 08006 Barcelona",4.8,534,7,4,17,81,81
+botiga_9-6,botiga_9,botiga de tennis,"9×9 a 0,5 km",6,IGLUSHOP-Tienda de Esquí y Montaña Barcelona,"Carrer d'Aribau, 35, Eixample, 08011 Barcelona",4.5,313,8,3,18,81,81
+botiga_9-7,botiga_9,botiga de tennis,"9×9 a 0,5 km",7,Top Game Sports,"Carrer d'Aragó, 534, Eixample, 08013 Barcelona",4.9,129,15,8,20,81,81
+botiga_9-8,botiga_9,botiga de tennis,"9×9 a 0,5 km",8,Esports Ricard Tarré,"Via Augusta, 103 cantanoda, Carrer de Sant Eusebi, 08006 Barcel…",4.3,169,9,5,13,79,81
+botiga_9-9,botiga_9,botiga de tennis,"9×9 a 0,5 km",9,Pàdel Nuestro Barcelona,"Carrer del Rosselló, 257, Eixample, 08008 Barcelona",4.1,54,14,8,20,79,81
+botiga_9-10,botiga_9,botiga de tennis,"9×9 a 0,5 km",10,M69 Barcelona,"Carrer de Muntaner, 69, Eixample, 08011 Barcelona",4.4,201,12,3,19,62,81
+botiga_9-11,botiga_9,botiga de tennis,"9×9 a 0,5 km",11,Decathlon,"Carrer de la Canuda, 20, Ciutat Vella, 08002 Barcelona",4.3,22267,18,12,20,61,81
+botiga_9-12,botiga_9,botiga de tennis,"9×9 a 0,5 km",12,Padelmania Barcelona,"Carrer dels Vergós, 58, Sarrià-Sant Gervasi, 08017 Barcelona",4.6,144,15,7,20,60,81
+botiga_9-13,botiga_9,botiga de tennis,"9×9 a 0,5 km",13,SPACE SNEAKERS YEEZY OFF WHITE JORDAN LIMITED,"Carrer de Muntaner, 59, Eixample, 08011 Barcelona",4.2,118,15,6,20,49,81
+botiga_9-14,botiga_9,botiga de tennis,"9×9 a 0,5 km",14,Sasco Esports,"Carrer del Doctor Ferran, 4, Les Corts, 08034 Barcelona",4.6,118,16,9,20,48,81
+botiga_9-15,botiga_9,botiga de tennis,"9×9 a 0,5 km",15,24Segons Basket,"Carrer de Viladomat, 3, Eixample, 08015 Barcelona",4.4,2945,16,4,20,47,81
+botiga_9-16,botiga_9,botiga de tennis,"9×9 a 0,5 km",16,i-Run Barcelona,"Travessera de Gràcia, 64, Sarrià-Sant Gervasi, 08006 Barcelona",4.9,1254,15,5,16,44,81
+botiga_9-17,botiga_9,botiga de tennis,"9×9 a 0,5 km",17,Tienda de Balonmano en Barcelona | Handbolaunpas,"Carrer de Floridablanca, 65, Eixample, 08015 Barcelona",4.8,346,16,4,20,44,81
+botiga_9-18,botiga_9,botiga de tennis,"9×9 a 0,5 km",18,Barcelona Tennis Lab,"Carrer dels Doctors Trias i Pujol, 7, Les Corts, 08034 Barcelona",4.9,110,17,9,20,44,81
+botiga_9-19,botiga_9,botiga de tennis,"9×9 a 0,5 km",19,Padel´s Barcelona,"Carrer del Moianès, 70, Sants-Montjuïc, 08014 Barcelona",4.8,268,17,6,20,40,81
+botiga_9-20,botiga_9,botiga de tennis,"9×9 a 0,5 km",20,Odda x Bandit Running,"Carrer de Pau Claris, 126, Eixample, 08009 Barcelona",5.0,36,19,10,20,34,81
+tenis_13-1,tenis_13,tienda de tenis,13×13 a 1 km,1,Match Ball - Tennis Pàdel Squash,"Carrer del Comte d'Urgell, 109, Eixample, 08011 Barcelona",4.5,214,2,1,10,169,169
+tenis_13-2,tenis_13,tienda de tenis,13×13 a 1 km,2,Tennis-Point | Botiga de Pàdel Barcelona,"Pg. de Gràcia, 99, Eixample, 08008 Barcelona",4.7,2054,3,1,7,169,169
+tenis_13-3,tenis_13,tienda de tenis,13×13 a 1 km,3,M1 Pàdel Barcelona,"Carrer del Comte Borrell, 157, Eixample, 08015 Barcelona",4.6,243,5,1,19,169,169
+tenis_13-4,tenis_13,tienda de tenis,13×13 a 1 km,4,Top Game Sports,"Carrer d'Aragó, 534, Eixample, 08013 Barcelona",4.9,129,11,6,19,168,169
+tenis_13-5,tenis_13,tienda de tenis,13×13 a 1 km,5,Ashi Running y Voleibol Barcelona,"Carrer de Muntaner, 126, Tienda, Eixample, 08036 Barcelona",4.0,370,9,1,18,167,169
+tenis_13-6,tenis_13,tienda de tenis,13×13 a 1 km,6,Miraqueta.com,"Rda. Gral. Mitre, 150, Sarrià-Sant Gervasi, 08006 Barcelona",4.8,534,9,3,18,163,169
+tenis_13-7,tenis_13,tienda de tenis,13×13 a 1 km,7,Esports Ricard Tarré,"Via Augusta, 103 cantanoda, Carrer de Sant Eusebi, 08006 Barcel…",4.3,169,11,4,20,158,169
+tenis_13-8,tenis_13,tienda de tenis,13×13 a 1 km,8,i-Run Barcelona,"Travessera de Gràcia, 64, Sarrià-Sant Gervasi, 08006 Barcelona",4.9,1254,14,1,20,135,169
+tenis_13-9,tenis_13,tienda de tenis,13×13 a 1 km,9,Sasco Esports,"Carrer del Doctor Ferran, 4, Les Corts, 08034 Barcelona",4.6,118,13,4,20,133,169
+tenis_13-10,tenis_13,tienda de tenis,13×13 a 1 km,10,M69 Barcelona,"Carrer de Muntaner, 69, Eixample, 08011 Barcelona",4.4,201,14,1,20,116,169
+tenis_13-11,tenis_13,tienda de tenis,13×13 a 1 km,11,Decathlon,"Carrer de la Canuda, 20, Ciutat Vella, 08002 Barcelona",4.3,22267,18,8,20,99,169
+tenis_13-12,tenis_13,tienda de tenis,13×13 a 1 km,12,ASICS Flagship Store,"Av. Diagonal, 543, Les Corts, 08029 Barcelona",4.2,818,16,2,20,94,169
+tenis_13-13,tenis_13,tienda de tenis,13×13 a 1 km,13,Padelmania Barcelona,"Carrer dels Vergós, 58, Sarrià-Sant Gervasi, 08017 Barcelona",4.6,144,17,9,20,92,169
+tenis_13-14,tenis_13,tienda de tenis,13×13 a 1 km,14,SPACE SNEAKERS YEEZY OFF WHITE JORDAN LIMITED,"Carrer de Muntaner, 59, Eixample, 08011 Barcelona",4.2,118,16,2,20,90,169
+tenis_13-15,tenis_13,tienda de tenis,13×13 a 1 km,15,IGLUSHOP-Tienda de Esquí y Montaña Barcelona,"Carrer d'Aribau, 35, Eixample, 08011 Barcelona",4.5,313,16,1,20,90,169
+tenis_13-16,tenis_13,tienda de tenis,13×13 a 1 km,16,Decathlon Gràcia,"Carrer Gran de Gràcia, 54, Gràcia, 08012 Barcelona",4.2,5621,18,8,20,87,169
+tenis_13-17,tenis_13,tienda de tenis,13×13 a 1 km,17,24Segons Basket,"Carrer de Viladomat, 3, Eixample, 08015 Barcelona",4.4,2945,16,1,20,85,169
+tenis_13-18,tenis_13,tienda de tenis,13×13 a 1 km,18,Nike Barcelona PDG,"Eixample, 08007 Barcelona",3.8,4365,17,1,20,83,169
+tenis_13-19,tenis_13,tienda de tenis,13×13 a 1 km,19,Barcelona Tennis Lab,"Carrer dels Doctors Trias i Pujol, 7, Les Corts, 08034 Barcelona",4.9,110,18,6,20,80,169
+tenis_13-20,tenis_13,tienda de tenis,13×13 a 1 km,20,Padel´s Barcelona,"Carrer del Moianès, 70, Sants-Montjuïc, 08014 Barcelona",4.8,268,17,1,20,72,169

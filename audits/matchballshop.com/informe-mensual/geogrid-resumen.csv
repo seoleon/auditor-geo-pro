@@ -1,0 +1,6 @@
+escaneo,busqueda,cuadricula,posicion_media,mejor,peor,puntos_top1_pct,puntos_top3_pct,quien_gana,pregunta_ia,lectura
+tenis_9,tienda de tenis,"9×9 a 0,5 km",2,1,4,49,91,MatchBall,¿Qué tiendas de tenis hay en el Eixample de Barcelona?,"Primera en la mitad de los puntos. Pierde hacia el noreste (Pg. de Gràcia, Tennis-Point) y queda segunda frente a M1 Pàdel en el sur."
+padel_9,tienda de pádel,"9×9 a 0,5 km",2,1,3,21,100,M1 Pàdel Barcelona,¿Qué tiendas especializadas en pádel recomiendas en Barcelona?,"La única búsqueda que no gana: M1 Pàdel queda primera en casi todo el Eixample, aunque MatchBall está siempre en el top 3."
+encordar_9,encordar raqueta,"9×9 a 0,5 km",1,1,1,100,100,MatchBall,¿Dónde encordar una raqueta de tenis en Barcelona?,"Primera en los 81 puntos. En ChatGPT, en cambio, esta pregunta la gana Top Game Sports, que en Maps es sexta."
+botiga_9,botiga de tennis,"9×9 a 0,5 km",1,1,2,58,100,MatchBall,,"Primera o segunda en todos los puntos: la ficha también funciona en catalán."
+tenis_13,tienda de tenis,13×13 a 1 km,2,1,10,,,MatchBall,¿Cuáles son las mejores tiendas de tenis de Barcelona?,"En toda la ciudad sigue con media 2. Cae al 5-10 en la Dreta de l'Eixample, cerca de Pg. de Gràcia, donde está Tennis-Point."
