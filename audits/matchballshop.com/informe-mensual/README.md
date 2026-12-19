@@ -33,3 +33,4 @@ Notas sobre los datos:
 - El resumen de visibilidad y la vista de citaciones no cuentan lo mismo: 7 frente a 16 respuestas que citan matchballshop.com, y 48 frente a 70 para decathlon.es. El resumen aplica sus filtros. Las cifras por web salen de la vista de citaciones.
 - Aunque el filtro dice «últimos 90 días», solo hay datos de la semana del 14 de diciembre.
 - Cada mes se añade una toma nueva de LLM Pulse y un rastreo nuevo para comparar con estas cifras.
+- `link-building-seguimiento.csv`: hoja de seguimiento del link building, una fila por oportunidad, con plantilla sugerida y estado.
