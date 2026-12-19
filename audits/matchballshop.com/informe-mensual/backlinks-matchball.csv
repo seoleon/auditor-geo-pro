@@ -1,0 +1,15 @@
+dominio,tipo,enlaces,activos,perdidos,nofollow,pagina_origen,destino,visto_por_ultima_vez,accion
+cnmontjuic.cat,Club con descuento,1,0,1,0,https://www.cnmontjuic.cat/match-ball-tofereix-un-descompte-del-20-a-la-botiga-referent-del-club-en-equipament-de-tennis-i-padel/,/,2026-12-12,Recuperar: era la noticia del club sobre el 20 % de descuento en la tienda. Pedir que la vuelvan a publicar o que pongan el enlace en su página de ventajas para socios.
+ctbarcino.cat,Club con descuento,1,0,1,0,https://ctbarcino.cat/social_serveis.php,/,2026-10-03,Recuperar: estaba en la página de servicios para socios. Pedir que vuelvan a poner el enlace.
+tennisbarcino.cat,Club con descuento,2,0,2,0,https://tennisbarcino.cat/social_serveis.php,/,2026-11-02,El mismo club en otro dominio. Recuperar junto con ctbarcino.cat.
+racc.cat,Club con descuento,2,2,0,2,https://www.racc.cat/descuentos/match-ball_ca/,/,2026-12-17,"Activo, pero nofollow. Mantener la oferta al día."
+racc.es,Club con descuento,2,2,0,2,https://www.racc.es/descuentos/match-ball/,/,2026-12-13,"Activo, pero nofollow. Mantener la oferta al día."
+gimnasiosbarcelona.com,Guía o directorio de Barcelona,2,2,0,2,https://gimnasiosbarcelona.com/compras/tiendas-padel/,/134-padel,2026-12-16,Enlaza desde la lista de tiendas de pádel a una URL antigua (/134-padel) que redirige a /collections/padel. Pedir la URL nueva y que la añadan también a su lista de tiendas de tenis.
+yeye.es,Guía o directorio de Barcelona,1,1,0,1,https://www.yeye.es/tiendas-padel-barcelona/,/,2026-12-18,"Lista de tiendas de pádel de Barcelona. Activo, nofollow."
+badmintonya.es,Guía o directorio de Barcelona,1,1,0,1,https://badmintonya.es/match-ball-tennis-padel-squash-racketball-frontennis-barcelona/,/,2026-12-02,"Ficha activa, nofollow. Ya está en el plan para completarla."
+padelportal.org,Directorio de pádel,2,2,0,0,https://padelportal.org/clubes/match-ball-tennis-padel-squash,/,2026-12-17,Ficha de club activa.
+padelink.cat,Directorio de pádel,1,1,0,0,https://padelink.cat/clubs/158,/,2026-09-02,Ficha de club activa.
+padelpulse.pro,Directorio de pádel,1,1,0,0,https://padelpulse.pro/clubs/match-ball-tennis-padel-squash.html,/,2026-11-05,Ficha de club activa.
+padelclub.world,Directorio de pádel,85,0,85,0,https://padelclub.world/listings/acs-tt-cool-sport-deva/,/,2026-11-07,"Perdido: 85 enlaces desde fichas de otros clubes. Sin valor propio, no hace falta recuperarlo."
+court-finder.es,Directorio automático de pistas,6,6,0,0,https://court-finder.es/courts/match-ball---tennis-padel-squash-eixample-catalunya-842783,/,2026-12-15,"Fichas generadas automáticamente, con parámetros utm. Poco valor; no hace falta hacer nada."
+empact.es,Agencia,42,42,0,0,https://empact.es/,/,2026-12-17,"Crédito de la agencia que hizo la web, en el pie de toda su página. Activo."
