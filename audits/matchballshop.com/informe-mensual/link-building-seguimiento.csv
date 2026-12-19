@@ -1,4 +1,6 @@
 dominio,tipo,authority_score,dificultad,contacto,plantilla,fecha_envio,fecha_recordatorio,estado,respuesta,enlace_conseguido,tipo_enlace,url_destino
+cnmontjuic.cat,Federación y clubes,,Baja,,1,,,Pendiente,Enlace perdido: recuperar,,,
+ctbarcino.cat,Federación y clubes,,Baja,,1,,,Pendiente,Enlace perdido: recuperar (también tennisbarcino.cat),,,
 fctennis.cat,Federación y clubes,38,Media,,1 o 2,,,Pendiente,,,,
 cec.cat,Federación y clubes,31,Media,,1 o 2,,,Pendiente,,,,
 openinternacionalvalencia.com,Federación y clubes,30,Media,,1 o 2,,,Pendiente,,,,
